@@ -7,22 +7,22 @@ Ein projektübergreifend wiederverwendbares Spec-Driven-Development-Kit. Die Pak
 Führe das Installationsskript aus dem Kit-Ordner aus und gib den gewünschten Ziel-Projektordner als Argument an. Der Ordner wird angelegt, falls er noch nicht existiert:
 
 ```sh
-bash install.sh /pfad/zum/projekt
+python3 install.py /pfad/zum/projekt
 ```
 
 Beispiel:
 
 ```sh
-bash install.sh "$HOME/Projects/mein-projekt"
+python3 install.py "$HOME/Projects/mein-projekt"
 ```
 
 Ohne genau einen Zielpfad bricht das Skript mit einer Verwendungshilfe ab. Das Kit wird nicht in seinen eigenen Quellordner installiert. Existiert der Zielpfad bereits als Datei, bricht das Skript mit einer Fehlermeldung ab.
 
-Das Skript benötigt `python3` und die neben `install.sh` liegende Datei `kit_installer.py`. Es ergänzt eine vorhandene `AGENTS.md` um einen markierten Kit-Abschnitt. Regeln, Workflow und Vorlagen liegen unter `.codex/rules/`, Skills unter `.codex/skills/`; Skills werden zusätzlich nach `.agents/skills/` kopiert, damit Codex sie erkennt.
+Das Skript benötigt `python3`. Es ergänzt eine vorhandene `AGENTS.md` um einen markierten Kit-Abschnitt. Regeln, Workflow und Vorlagen liegen unter `.codex/rules/`, Skills unter `.codex/skills/`; Skills werden zusätzlich nach `.agents/skills/` kopiert, damit Codex sie erkennt.
 
 ## Kit in einem Projekt aktualisieren
 
-Führe denselben Installationsbefehl erneut mit dem Projektpfad aus. Die Kit-Version steht in `install.sh`; die installierte Version und Prüfsummen der Kit-Dateien stehen im Projekt unter `.codex/ai-engineering/install-manifest.json`. Ein Update ist nur möglich, wenn die Version des Kits größer ist als die installierte Version. Für jede veröffentlichte Kit-Änderung muss `KIT_VERSION` in `install.sh` erhöht werden; verwendet wird das Format `MAJOR.MINOR.PATCH`.
+Führe denselben Installationsbefehl erneut mit dem Projektpfad aus. Die Kit-Version steht in `install.py`; die installierte Version und Prüfsummen der Kit-Dateien stehen im Projekt unter `.codex/ai-engineering/install-manifest.json`. Ein Update ist nur möglich, wenn die Version des Kits größer ist als die installierte Version. Für jede veröffentlichte Kit-Änderung muss `KIT_VERSION` in `install.py` erhöht werden; verwendet wird das Format `MAJOR.MINOR.PATCH`.
 
 Bei versionierten Installationen prüft das Skript die zuvor installierten Kit-Dateien und den markierten Abschnitt in `AGENTS.md`. Lokal geänderte oder fehlende Kit-Dateien und Kollisionen mit neuen Kit-Dateien führen vor dem Update zu einem Fehler mit Angabe der Pfade. Entfernte Kit-Dateien werden gelöscht, sofern sie unverändert sind. Andere Projektdateien, eigene Skills, `.codex/IDEA.md`, `.codex/PROJECT.md` und Inhalte außerhalb des markierten `AGENTS.md`-Abschnitts bleiben erhalten. Bei einem Fehler während der Dateischreibvorgänge versucht das Skript, bereits geänderte Dateien wiederherzustellen; das Manifest mit der neuen Version wird zuletzt geschrieben.
 
@@ -113,8 +113,12 @@ Für kleine, eindeutige Aufgaben kann Codex Spec und Plan knapp halten. Bei Änd
 - `.codex/skills/` – Projektinitialisierung, Setup-Verifikation, Git-Skill, Spec-/Planungs-, Supabase-, NestJS/PostgreSQL-, C#/SQL-Server- und SQLite-Datenspeicher-Skills, DSGVO- und Deploy-Skills, Entwicklungs-Skills für SwiftUI, Next.js und Angular sowie gemeinsame UI-Accessibility- und UI-Verifikations-Skills
 - `$project-init` – Discovery-Interview, Produktvision, priorisierte Feature-Map und Design-System vor der Implementierung
 - `$project-add-feature` – Feature-Ideen klären, mit vorhandenen Features abgleichen und als Spec ablegen
-- `install.sh` und `kit_installer.py` – versionierte Installation und konfliktbewusste Aktualisierung
+- `install.py` – versionierte Installation und konfliktbewusste Aktualisierung
 
 Nach Installation kann ein Skill mit `$project-init`, `$project-add-feature`, `$spec-driven-development`, `$project-feature-planning`, `$project-verify-setup` oder `$implementation-review` aufgerufen werden.
 
 `$spec-driven-development` nutzt EPIC als an Umfang und Risiko angepasste Hilfe zum Erstellen und Prüfen von Anforderungen. Für größere Vorhaben verbindet der Ablauf Anforderungen, Plan und Nachweise; das vertiefte Review und eine optionale Bewertung sind in der [EPIC-Referenz](.codex/skills/spec-driven-development/references/epic.md) beschrieben. Kleine eindeutige Änderungen bleiben kompakt.
+
+## Lizenz und Änderungen
+
+Das Kit steht unter der [MIT-Lizenz](LICENSE). Wichtige Änderungen sind im [Changelog](CHANGELOG.md) dokumentiert.

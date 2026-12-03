@@ -11,6 +11,8 @@ import stat
 import sys
 import tempfile
 
+# Bei jeder veröffentlichten Änderung am installierten Kit erhöhen (MAJOR.MINOR.PATCH).
+KIT_VERSION = '1.0.1'
 START = '<!-- AI-ENGINEERING-KIT:START -->'
 END = '<!-- AI-ENGINEERING-KIT:END -->'
 MANIFEST = '.codex/ai-engineering/install-manifest.json'
@@ -80,11 +82,12 @@ def section(data):
 
 
 def main():
-    if len(sys.argv) != 4:
-        fail('Aufruf über install.sh mit genau einem Projektpfad erforderlich.')
-    kit_version, source_name, target_name = sys.argv[1:]
+    if len(sys.argv) != 2:
+        fail(f'Verwendung: python3 {sys.argv[0]} /pfad/zum/projekt')
+    kit_version = KIT_VERSION
+    target_name = sys.argv[1]
     current_version = version(kit_version)
-    source = Path(source_name).resolve()
+    source = Path(__file__).resolve().parent
     target = Path(target_name).resolve()
     if target == source:
         fail('Das Kit kann nicht in seinen eigenen Paketordner installiert werden.')
