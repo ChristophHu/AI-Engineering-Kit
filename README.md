@@ -18,7 +18,15 @@ bash install.sh "$HOME/Projects/mein-projekt"
 
 Ohne genau einen Zielpfad bricht das Skript mit einer Verwendungshilfe ab. Das Kit wird nicht in seinen eigenen Quellordner installiert. Existiert der Zielpfad bereits als Datei, bricht das Skript mit einer Fehlermeldung ab.
 
-Das Skript fügt einer vorhandenen `AGENTS.md` einen markierten Kit-Abschnitt hinzu und installiert Skills ohne vorhandene gleichnamige Skills zu überschreiben. Bei Namenskonflikten bricht es ab und nennt die betroffenen Pfade. Regeln, Workflow und Vorlagen liegen unter `.codex/rules/`, Skills unter `.codex/skills/`; Skills werden zusätzlich nach `.agents/skills/` kopiert, damit Codex sie erkennt.
+Das Skript benötigt `python3` und die neben `install.sh` liegende Datei `kit_installer.py`. Es ergänzt eine vorhandene `AGENTS.md` um einen markierten Kit-Abschnitt. Regeln, Workflow und Vorlagen liegen unter `.codex/rules/`, Skills unter `.codex/skills/`; Skills werden zusätzlich nach `.agents/skills/` kopiert, damit Codex sie erkennt.
+
+## Kit in einem Projekt aktualisieren
+
+Führe denselben Installationsbefehl erneut mit dem Projektpfad aus. Die Kit-Version steht in `install.sh`; die installierte Version und Prüfsummen der Kit-Dateien stehen im Projekt unter `.codex/ai-engineering/install-manifest.json`. Ein Update ist nur möglich, wenn die Version des Kits größer ist als die installierte Version. Für jede veröffentlichte Kit-Änderung muss `KIT_VERSION` in `install.sh` erhöht werden; verwendet wird das Format `MAJOR.MINOR.PATCH`.
+
+Bei versionierten Installationen prüft das Skript die zuvor installierten Kit-Dateien und den markierten Abschnitt in `AGENTS.md`. Lokal geänderte oder fehlende Kit-Dateien und Kollisionen mit neuen Kit-Dateien führen vor dem Update zu einem Fehler mit Angabe der Pfade. Entfernte Kit-Dateien werden gelöscht, sofern sie unverändert sind. Andere Projektdateien, eigene Skills, `.codex/IDEA.md`, `.codex/PROJECT.md` und Inhalte außerhalb des markierten `AGENTS.md`-Abschnitts bleiben erhalten. Bei einem Fehler während der Dateischreibvorgänge versucht das Skript, bereits geänderte Dateien wiederherzustellen; das Manifest mit der neuen Version wird zuletzt geschrieben.
+
+Bei Projekten **ohne Installationsmanifest** werden gleichnamige Kit-Dateien und der markierte Abschnitt in `AGENTS.md` ohne Konfliktprüfung überschrieben. Andere Dateien bleiben erhalten. Da bei solchen älteren Installationen eine Bestandsliste fehlt, werden veraltete Kit-Dateien mit anderen Namen nicht automatisch entfernt. Sichere lokale Anpassungen an Kit-Dateien vor dieser erstmaligen Übernahme.
 
 Nach der Installation fragt das Skript interaktiv nach einer ersten Projektbeschreibung und speichert sie als ursprüngliche Idee unter `.codex/IDEA.md`. Als Orientierung nennt es mögliche Inhalte wie Projektziel, Plattform und Frontend-Technologie (z. B. Next.js oder Angular), Anwendungsstruktur, Systemdesign, Referenzprodukt, Nutzer, Monetarisierung, Integrationen und Datenbankstrukturen. Bei nicht-interaktiver Ausführung wird dort eine ausfüllbare Vorlage mit diesen Hinweisen angelegt.
 
@@ -81,7 +89,6 @@ Nenne bei einem Update die bestehende Feature-Datei und beschreibe, was sich än
 
 Der Agent liest die vorhandene Spec und den relevanten Code, klärt wesentliche offene Fragen und aktualisiert die Anforderungen passend zum Auftrag. Bereits vorhandene Inhalte und Entscheidungen werden berücksichtigt; `create_at` bleibt erhalten. Bei einer eigenständigen neuen Funktion kannst du stattdessen `$project-add-feature` verwenden. Kleine, eindeutige Änderungen können auch knapp behandelt werden.
 
-Das Installationsskript aktualisiert ein bereits installiertes Kit nicht automatisch: Bei vorhandenen Kit-Dateien oder dem markierten Abschnitt in `AGENTS.md` bricht es ab, statt sie zu überschreiben.
 
 ## Ablauf
 
@@ -106,7 +113,7 @@ Für kleine, eindeutige Aufgaben kann Codex Spec und Plan knapp halten. Bei Änd
 - `.codex/skills/` – Projektinitialisierung, Setup-Verifikation, Git-Skill, Spec-/Planungs-, Supabase-, NestJS/PostgreSQL-, C#/SQL-Server- und SQLite-Datenspeicher-Skills, DSGVO- und Deploy-Skills, Entwicklungs-Skills für SwiftUI, Next.js und Angular sowie gemeinsame UI-Accessibility- und UI-Verifikations-Skills
 - `$project-init` – Discovery-Interview, Produktvision, priorisierte Feature-Map und Design-System vor der Implementierung
 - `$project-add-feature` – Feature-Ideen klären, mit vorhandenen Features abgleichen und als Spec ablegen
-- `install.sh` – idempotente, konfliktbewusste Integration
+- `install.sh` und `kit_installer.py` – versionierte Installation und konfliktbewusste Aktualisierung
 
 Nach Installation kann ein Skill mit `$project-init`, `$project-add-feature`, `$spec-driven-development`, `$project-feature-planning`, `$project-verify-setup` oder `$implementation-review` aufgerufen werden.
 
