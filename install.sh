@@ -79,6 +79,8 @@ BLOCK="$MARKER_START
 Für Entwicklungsaufgaben beachte \`.codex/rules/RULES.md\` und den passenden Ablauf in \`.codex/rules/WORKFLOW.md\`. Spec-Driven Development ist der Standard für mehrteilige oder unklare Anforderungen; halte einfache Änderungen leichtgewichtig. Skills liegen unter \`.codex/skills/\` und \`.agents/skills/\`.
 
 Beim ersten Arbeitsauftrag nach dieser Installation prüfe zuerst den Repository-Status und folge \`.codex/skills/git-workflow-and-versioning/SKILL.md\`: Nutze ein vorhandenes Repository ohne verschachteltes \`.git\`; initialisiere mit \`git init\` nur dann am Projektstamm, wenn noch kein Repository zuständig ist. Erstelle bei einem frischen Repository nach Prüfung der Dateien direkt den ersten Commit.
+
+Beginne die Arbeit an einer neuen oder noch unklaren Projektidee mit \`\$project-init\` und lies dazu \`.codex/IDEA.md\` sowie \`.codex/skills/project-init/SKILL.md\`. Berücksichtige vorhandene Projektunterlagen und bereits bestätigte Entscheidungen. Starte keine erneute Projektinitialisierung für eine konkrete neue Funktion in einem etablierten Projekt; nutze dafür \`\$project-add-feature\`.
 $MARKER_END"
 
 mkdir -p "$KIT_DEST"

@@ -24,4 +24,6 @@ Nutze diesen Skill, wenn ein Spec-Driven-Plan umgesetzt oder eine Umsetzung anha
 14. Wenn die Umsetzung von lokaler Laufzeit, CLI, Konfiguration oder Umgebungsvariablen abhängt, nutze `$project-verify-setup` für die Readiness-Prüfung, ohne geheime Werte offenzulegen.
 15. Wenn die Aufgabe einen Commit umfasst oder ein abgeschlossener, geprüfter Arbeitsschritt committet werden soll, nutze `$git-workflow-and-versioning` für Staging, Diff-Prüfung und Commit.
 
+Bei einer Feature-Spec unter `features/` mit dem Frontmatter aus `$project-add-feature` aktualisiere nach vollständig umgesetztem Feature und belegter erfolgreicher Prüfung aller anwendbaren Abnahmekriterien `status` auf `implemented` und `implemented_at` auf den tatsächlichen Abschlusszeitpunkt als ISO-8601-String mit UTC-Offset aus der Laufzeitumgebung. Bewahre `id`, `title`, `create_at`, weitere Felder und Inhalte. Bei offenen oder nicht geprüften Kriterien bleibt `status: planned` und `implemented_at: null`; berichte die offenen Punkte. Erfinde bei älteren Dateien keine fehlenden Zeitstempel oder Statuswerte.
+
 Ergebnis: Implementierung beziehungsweise Review mit nachvollziehbarem Status pro Abnahmekriterium.

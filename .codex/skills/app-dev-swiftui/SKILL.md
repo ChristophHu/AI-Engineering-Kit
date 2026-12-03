@@ -1,11 +1,15 @@
 ---
-name: app-dev-swiftu
-description: Plant, implementiert oder prüft Funktionen einer bestehenden nativen Apple-App mit SwiftUI unter Beachtung ihrer unterstützten Plattformen, Bereitstellungsziele und Projektkonventionen.
+name: app-dev-swiftui
+description: Plant, erstellt, erweitert oder prüft native Apple-Apps mit SwiftUI unter Beachtung ihrer unterstützten Plattformen, Bereitstellungsziele und Projektkonventionen.
 ---
 
 # SwiftUI-App-Entwicklung
 
 Nutze diesen Skill für native Apple-Apps mit SwiftUI, einschließlich iOS, iPadOS und macOS. Beginne mit der abgestimmten Spec und dem Plan, sofern vorhanden; nutze bei größeren Aufgaben zuerst `$spec-driven-development` und `$project-feature-planning`.
+
+## Neue SwiftUI-Projekte
+
+Lies für die Planung und Erstellung einer neuen SwiftUI-App verpflichtend [Projektstruktur](references/projektstruktur.md). Verwende deren Ordnerstruktur als verbindliche Grundlage für den App-Quellcode und verankere sie mit konkreten Pfaden im Implementierungsplan. Lege die Grundbereiche beim Projektgerüst an und ordne neue Dateien nach ihrer Verantwortung ein. Ergänze Unterordner und Funktionen nur bei tatsächlichem Bedarf. Prüfe bei der Umsetzung die Dateizuordnung und Xcode-Target-Mitgliedschaft sowie den Build; dokumentiere nicht ausführbare Prüfungen. Eine ausdrücklich vereinbarte abweichende Projektstruktur hat Vorrang.
 
 ## Projekt vor Änderungen untersuchen
 
@@ -16,9 +20,9 @@ Nutze diesen Skill für native Apple-Apps mit SwiftUI, einschließlich iOS, iPad
 
 ## Projektmuster aus PolMan RS-DB
 
-Bei Aufgaben zu Projektstruktur, gemeinsamen View-Modifiern, Screenshot-Onboarding oder Farb- und Darstellungssystem nutze bei Bedarf die folgenden Referenzen. Die Muster stammen aus einer iOS-App und sind eine anpassbare Referenz, keine verbindliche Architektur oder vollständiges App-Gerüst. Prüfe zuerst die Ziel-App, ihr Deployment-Target sowie vorhandene Typen, Assets und Einstellungen. Übernimm nur benötigte Teile und integriere sie in die bestehende Architektur.
+Die folgenden Referenzen stammen aus einer iOS-App. Für neue SwiftUI-Projekte gilt die Projektstruktur wie oben beschrieben; die übrigen Muster sind optionale Ausgangspunkte, kein vollständiges App-Gerüst. Bei bestehenden Apps prüfe zuerst die Ziel-App, ihr Deployment-Target sowie vorhandene Typen, Assets und Einstellungen. Übernimm nur benötigte Teile und integriere sie in die bestehende Architektur.
 
-- Für Aufbau und Einordnung lies [Projektstruktur](references/projektstruktur.md).
+- Für neue Apps lies [Projektstruktur](references/projektstruktur.md) verpflichtend; bei bestehenden Apps nutze sie zur Einordnung, ohne deren Architektur ungefragt umzubauen.
 - Für View-Modifier und ihre Abhängigkeiten lies [Extensions](references/extensions.md); Quelldateien liegen in [references/Extensions](references/Extensions).
 - Für Einbindung und Zustand des Screenshot-Onboardings lies [Onboarding](references/onboarding.md); die Komponente liegt in [references/Onboarding](references/Onboarding).
 - Für semantische Farben, Akzentwahl und Appearance lies [Farben](references/farben.md); Quelldateien und Farbassets liegen in [assets/AccentColor](assets/AccentColor) und [assets/Colors.xcassets](assets/Colors.xcassets).

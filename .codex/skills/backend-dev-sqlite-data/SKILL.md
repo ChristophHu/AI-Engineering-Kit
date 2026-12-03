@@ -98,7 +98,7 @@ Wähle Prüfungen passend zur Plattform und zum abgestimmten Plan. Relevante Pr�
 - Dauerhaftigkeit auf dem Server, Sicherungs- und Wiederherstellungsverfahren sowie Migrationen anhand einer lokalen oder Testkopie prüfen; richte Setup-Prüfungen nicht auf Produktion.
 - Bestätigen, dass Sicherungen und Exporte konsistent sind und keine unbeabsichtigten Geheimnisse enthalten.
 
-Führe destruktive Resets, Produktionsmigrationen oder Änderungen gehosteter Daten nicht ohne ausdrückliche Autorisierung für Umgebung und Aktion aus. Nutze `$project-verify-setup` für die Einsatzbereitschaft von Laufzeit und Umgebung, `$app-dev-swiftu`, `$app-dev-nextjs` oder `$app-dev-angular` für Plattformkonventionen und den gewählten Backend-Skill für entfernte Integration. Berichte ausgeführte und nicht ausgeführte Prüfungen, offene Entscheidungen und bekannte Speichergrenzen.
+Führe destruktive Resets, Produktionsmigrationen oder Änderungen gehosteter Daten nicht ohne ausdrückliche Autorisierung für Umgebung und Aktion aus. Nutze `$project-verify-setup` für die Einsatzbereitschaft von Laufzeit und Umgebung, `$app-dev-swiftui`, `$app-dev-nextjs` oder `$app-dev-angular` für Plattformkonventionen und den gewählten Backend-Skill für entfernte Integration. Berichte ausgeführte und nicht ausgeführte Prüfungen, offene Entscheidungen und bekannte Speichergrenzen.
 
 ## Offizielle Dokumentation
 
