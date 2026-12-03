@@ -13,6 +13,7 @@ Wichtige Änderungen am AI Engineering Kit werden hier dokumentiert.
 
 - Der Installer wird direkt mit `python3 install.py` gestartet. Er ersetzt `install.sh` und `kit_installer.py`.
 - Jede neue Feature-Idee, einschließlich Erweiterungen, erhält eine eigene Spec. Umgesetzte Features behalten Status und Abschlusszeitpunkt.
+- Implementierungspläne für Feature-Specs werden bei einem gesonderten Planungsauftrag in derselben Feature-Datei festgehalten.
 
 ## 1.0.0
 

@@ -30,7 +30,7 @@ Untersuche die vorhandene Architektur und Konventionen. Leite aus jedem Abnahmek
 
 Prüfe über Spec, Plan und vorhandene Aufgaben hinweg einheitliche Begriffe, Kennungen und Schnittstellen. Verknüpfe wesentliche Anforderungen mit Kriterien, zuständigen Schritten und geplanten Prüfungen; reine Querschnitts- oder Verwaltungsaufgaben benötigen keine künstliche Zuordnung.
 
-**Ausgabe:** Ein maßgeblicher Plan pro Vorhaben mit Schritten, Verifikation und Rückverfolgbarkeit zu den Kriterien, beispielsweise `PLAN.md` am bestehenden Planungsort. Aufgaben und Status können im Plan stehen; ein vorhandenes Aufgabensystem wird stattdessen verlinkt, ohne einen zweiten Aufgabenstatus zu pflegen. Nutze `$project-feature-planning` als Einstieg und bei Bedarf `$project-plan-and-tasks` zur detaillierten Zerlegung desselben Plans. Fremde Pläne und offene Aufgaben werden nicht überschrieben oder gelöscht; für ein neues Vorhaben kann ein eigener Plan am bestehenden Ort entstehen.
+**Ausgabe:** Ein maßgeblicher Plan pro Vorhaben mit Schritten, Verifikation und Rückverfolgbarkeit zu den Kriterien. Liegt die Feature-Spec unter `features/`, steht der Implementierungsplan als eigener Abschnitt in derselben Datei; keine zusätzliche Plandatei unter `.codex/` anlegen. Für andere Vorhaben kann der Plan beispielsweise `PLAN.md` am bestehenden Planungsort sein. Aufgaben und Status können im Plan stehen; ein vorhandenes Aufgabensystem wird stattdessen verlinkt, ohne einen zweiten Aufgabenstatus zu pflegen. Nutze `$project-feature-planning` als Einstieg und bei Bedarf `$project-plan-and-tasks` zur detaillierten Zerlegung desselben Plans. Fremde Pläne und offene Aufgaben werden nicht überschrieben oder gelöscht; für ein neues Vorhaben kann ein eigener Plan am bestehenden Ort entstehen.
 
 ### 3. Implement
 
@@ -54,7 +54,7 @@ Ordne tatsächliche Nachweise bei vorhandenen Kennungen den Kriterien und bei Be
 ## Umfang passend wählen
 
 - Triviale, lokale Änderung: Spec, Plan und Verifikation können als kurze Abschnitte in der Antwort geführt werden.
-- Mehrteilige Funktion: eigene Spec und Plan im vom Projekt genutzten Planungsordner.
+- Mehrteilige Funktion: eigene Spec unter `features/` mit Implementierungsplan als gesondertem Abschnitt derselben Datei.
 - Riskante oder architekturprägende Änderung: Unsicherheiten, Migration, Kompatibilität und Rückweg ausdrücklich festhalten.
 
 Nutze vorhandene Projektordner und Vorlagen, falls vorhanden. Lege keine parallele Dokumentationsstruktur an, wenn das Repository bereits eine passende hat.

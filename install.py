@@ -12,7 +12,7 @@ import sys
 import tempfile
 
 # Bei jeder veröffentlichten Änderung am installierten Kit erhöhen (MAJOR.MINOR.PATCH).
-KIT_VERSION = '1.0.2'
+KIT_VERSION = '1.0.3'
 START = '<!-- AI-ENGINEERING-KIT:START -->'
 END = '<!-- AI-ENGINEERING-KIT:END -->'
 MANIFEST = '.codex/ai-engineering/install-manifest.json'

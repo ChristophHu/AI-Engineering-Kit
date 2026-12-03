@@ -32,4 +32,4 @@ Prüfe im **Review-Modus** vorhandene Spec und, soweit vorhanden, Plan und Aufga
 13. Wenn SQLite in einer App, im Backend oder im Browser eingesetzt wird, ziehe `$backend-dev-sqlite-data` für Speicherort, Datenhoheit, Migrationen, Offline-Verhalten und Synchronisierung heran.
 14. Wenn die Umsetzung von lokaler Laufzeit, CLI, Konfiguration oder Zielumgebung abhängt, nutze `$project-verify-setup` für eine sichere Readiness-Prüfung.
 
-Ergebnis: eine überprüfbare Spec und klar markierte offene Punkte. Beginne Implementierung erst, wenn sie zum Auftrag passt und notwendige Entscheidungen geklärt sind.
+Ergebnis: eine überprüfbare Spec und klar markierte offene Punkte. Bei Übergabe durch `$project-add-feature` endet der Auftrag mit der Spec; erstelle weder einen Implementierungsplan noch eine zusätzliche Datei unter `.codex/`. Bei später beauftragter Planung zu einer Feature-Spec unter `features/` gehört der Plan als eigener Abschnitt in dieselbe Datei. Beginne Implementierung erst, wenn sie zum Auftrag passt und notwendige Entscheidungen geklärt sind.

@@ -63,6 +63,8 @@ Nach deiner Bestätigung übergibt der Skill automatisch an `$spec-driven-develo
 
 > Plane die Umsetzung von `features/TERM_01_termine-exportieren.md` mit `$project-feature-planning`.
 
+Der Implementierungsplan wird dabei als eigener Abschnitt in dieser Feature-Datei ergänzt. Eine separate Plandatei unter `.codex/` ist dafür nicht vorgesehen; die Spec und ihr Frontmatter bleiben erhalten.
+
 ### Dateiname und Status
 
 Ein Dateiname wie `features/TERM_01_termine-exportieren.md` enthält ein Bereichskürzel, eine mindestens zweistellige Nummer und ein erkennbares Ziel. Der Skill verwendet ein passendes vorhandenes Kürzel oder bestimmt ein neues und wählt eine freie Nummer. Jede neue Feature-Idee erhält eine eigene Datei, auch wenn sie ein bestehendes Feature erweitert.
