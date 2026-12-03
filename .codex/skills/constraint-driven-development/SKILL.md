@@ -56,7 +56,7 @@ Fasse die Ergebnisse in zwei Zeilen zusammen und frage nur nach offenen Punkten.
 
 ### Schritt 2: Vier Fragen mit je einem Standardwert
 
-Befolge das Vorgehen von `interview-me` mit jeweils einer Frage. Ergänze hier für jede Frage einen Standardwert, sodass auch „Ich weiß es nicht“ zu einer verwendbaren Konfiguration führt.
+Befolge das Vorgehen von `project-interview` mit jeweils einer Frage. Ergänze hier für jede Frage einen Standardwert, sodass auch „Ich weiß es nicht“ zu einer verwendbaren Konfiguration führt.
 
 ```
 Q1: Beyond the floor, which of these do you want enforced?
@@ -313,7 +313,7 @@ Der Skill wurde korrekt angewendet, wenn:
 
 ## Siehe auch
 
-- `interview-me` — Vorgehen mit jeweils einer Frage
+- `project-interview` — Vorgehen mit jeweils einer Frage
 - `code-review-and-quality` — Durchführung des Reviews; dieser Skill legt dessen Qualitätsschranken fest
 - `ci-cd-and-automation` — Erstellung der Pipeline für die Prüfungen
 - `test-driven-development` — Testsuite als Grundlage für Coverage- und Mutationstests

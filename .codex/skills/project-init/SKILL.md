@@ -1,9 +1,9 @@
 ---
-name: init
+name: project-init
 description: Entwickelt eine ursprüngliche App-Idee vor der Implementierung durch ein angepasstes Interview mit jeweils einer Frage zu einem abgestimmten Produktbrief, einer Designsystemrichtung und einer priorisierten Feature-Map.
 ---
 
-# Init
+# Project Init
 
 ## Ziel
 
@@ -13,18 +13,18 @@ Dieser Skill ist für neue Projekte, frühe Produktkonzepte oder bestehende Proj
 
 ## Einstieg und Reihenfolge
 
-`$init` ist der Einstieg für die Projektinitialisierung und koordiniert die folgenden Schritte. Beachte zunächst `AGENTS.md` und verbindliche Projektanweisungen sowie den Git-Workflow nach der Installation. `$idea-refine` ist für die Ideenschärfung zuständig; `$init` wiederholt sie danach nicht. Wenn bereits eine `.codex/PROJECT.md` existiert, darf sie gelesen werden, um eine bereits abgeschlossene Ideenschärfung und bestätigte Entscheidungen festzustellen. Ihre bloße Existenz belegt die Ideenschärfung nicht; lies sie vor Änderungen und bewahre vorhandene Inhalte.
+`$project-init` ist der Einstieg für die Projektinitialisierung und koordiniert die folgenden Schritte. Beachte zunächst `AGENTS.md` und verbindliche Projektanweisungen sowie den Git-Workflow nach der Installation. `$project-idea-refine` ist für die Ideenschärfung zuständig; `$project-init` wiederholt sie danach nicht. Wenn bereits eine `.codex/PROJECT.md` existiert, darf sie gelesen werden, um eine bereits abgeschlossene Ideenschärfung und bestätigte Entscheidungen festzustellen. Ihre bloße Existenz belegt die Ideenschärfung nicht; lies sie vor Änderungen und bewahre vorhandene Inhalte.
 
 Für die Auswahl passender Skills während und nach der Initialisierung beachte `.codex/rules/references/skill-auswahl.md`. Die Übersicht beschreibt auch den direkten Einstieg für spätere Aufgaben in bestehenden Projekten; sie begründet keine erneute Initialisierung und keine Pflicht, alle genannten Skills auszuführen.
 
 1. Lies `.codex/IDEA.md` als ursprüngliche Projektbeschreibung und berücksichtige zusätzliche Angaben aus dem Gespräch. Fehlt sie oder enthält sie nur die leere Installationsvorlage, bitte den Nutzer um die Idee und halte sie in `.codex/IDEA.md` fest. Bewahre eine bereits ausgefüllte ursprüngliche Idee unverändert; frage nur fehlende wesentliche Angaben nach. Stelle genau eine Frage pro Gesprächsrunde und warte auf die Antwort.
-2. Prüfe eine vorhandene `.codex/PROJECT.md` und die Angaben im Gespräch auf bereits abgeschlossene Ideenschärfung und bestätigte Entscheidungen. Ziehe `$interview-me` nur heran, wenn Ziel, Zielgruppe, Erfolg oder wesentliche Grenzen weiterhin unklar sind. Übernimm bekannte Antworten und Entscheidungen; wiederhole keine geklärten Fragen. Das Interview klärt die Absicht, `$init` bleibt für den Gesamtprozess zuständig.
-3. Wenn die Ideenschärfung noch nicht abgeschlossen ist, nutze `$idea-refine` für `.codex/IDEA.md`: Problem, Zielgruppe, Lösungsrichtung, Annahmen und erster Umfang werden abgestimmt. `$idea-refine` erstellt danach die Ausarbeitung in `.codex/PROJECT.md` mit Verweis auf `.codex/IDEA.md`. Ist eine abgeschlossene Ideenschärfung bereits im Gespräch oder in Projektunterlagen nachvollziehbar, übernimm ihr Ergebnis und starte `$idea-refine` nicht erneut.
+2. Prüfe eine vorhandene `.codex/PROJECT.md` und die Angaben im Gespräch auf bereits abgeschlossene Ideenschärfung und bestätigte Entscheidungen. Ziehe `$project-interview` nur heran, wenn Ziel, Zielgruppe, Erfolg oder wesentliche Grenzen weiterhin unklar sind. Übernimm bekannte Antworten und Entscheidungen; wiederhole keine geklärten Fragen. Das Interview klärt die Absicht, `$project-init` bleibt für den Gesamtprozess zuständig.
+3. Wenn die Ideenschärfung noch nicht abgeschlossen ist, nutze `$project-idea-refine` für `.codex/IDEA.md`: Problem, Zielgruppe, Lösungsrichtung, Annahmen und erster Umfang werden abgestimmt. `$project-idea-refine` erstellt danach die Ausarbeitung in `.codex/PROJECT.md` mit Verweis auf `.codex/IDEA.md`. Ist eine abgeschlossene Ideenschärfung bereits im Gespräch oder in Projektunterlagen nachvollziehbar, übernimm ihr Ergebnis und starte `$project-idea-refine` nicht erneut.
 4. Lies nach der Ideenschärfung die `.codex/PROJECT.md`, vorhandene Projektdokumentation und relevante Repository-Struktur. Übernimm bereits geklärtes Problem, Zielgruppe und Lösungsrichtung; frage nur nach fehlenden Angaben für Produktvision, Designsystem, Backend und Feature-Map. Kläre konkrete Widersprüche, ohne eine erneute Ideenschärfung zu beginnen oder vorhandene Inhalte stillschweigend zu überschreiben.
 5. Untersuche gegebenenfalls `docs/PRD.md`, `features/INDEX.md`, `docs/data-model.md`, `docs/app-shell.md` und `docs/design-system.md`. Wenn der kanonische Produktbrief bereits substanziell vollständig ist, initialisiere ihn nicht erneut und überschreibe ihn nicht. Liegt ein eindeutiger Folgeauftrag vor, informiere den Nutzer und fahre im autorisierten Umfang mit `$spec-driven-development` für die Funktion oder gezielte Aktualisierung fort. Ist die gewünschte Richtung tatsächlich unklar, frage nach und warte.
 6. Ermittle die Projektsprache aus den Anweisungen und Unterlagen und verwende sie für Gespräch und Artefakte. Übersetze bei Bedarf Überschriften und Anleitungstexte eines englischen Scaffolds, ohne Dateinamen oder HTML-Kommentare zu ändern. Erstelle oder bearbeite kein `CLAUDE.md`. Ist die Sprache unklar, stelle eine Frage mit Empfehlung.
 
-Die vom Installer in `.codex/IDEA.md` angelegte erste Beschreibung ist noch keine abgeschlossene Produktinitialisierung. Die durch `$idea-refine` erstellte `.codex/PROJECT.md` dokumentiert die konkretisierte Richtung und wird im weiteren Verlauf behutsam ergänzt.
+Die vom Installer in `.codex/IDEA.md` angelegte erste Beschreibung ist noch keine abgeschlossene Produktinitialisierung. Die durch `$project-idea-refine` erstellte `.codex/PROJECT.md` dokumentiert die konkretisierte Richtung und wird im weiteren Verlauf behutsam ergänzt.
 
 ## Das Erkundungsinterview
 
@@ -76,7 +76,7 @@ Nutze `.codex/rules/templates/BACKEND-ENTSCHEIDUNG.md` oder eine vorhandene glei
 
 Wenn Supabase gewählt wird:
 
-- Führe „Einrichtung der Supabase-Infrastruktur“ nicht als Produktfunktion auf. Projektinitialisierung, lokale Dienste, Client-Anbindung und Umgebungskonfiguration sind Einrichtungsarbeit, kein sichtbares Nutzerverhalten. Halte sie als Setup-Abhängigkeiten für `$verify-setup` fest und nicht in der nutzerseitigen Feature-Map.
+- Führe „Einrichtung der Supabase-Infrastruktur“ nicht als Produktfunktion auf. Projektinitialisierung, lokale Dienste, Client-Anbindung und Umgebungskonfiguration sind Einrichtungsarbeit, kein sichtbares Nutzerverhalten. Halte sie als Setup-Abhängigkeiten für `$project-verify-setup` fest und nicht in der nutzerseitigen Feature-Map.
 - Sind Konten erforderlich, nimm eine tatsächliche Funktion **User Accounts & Authentication** mit nutzersichtbarer Registrierung und Anmeldung sowie der erforderlichen Grundlage für Nutzerdaten auf. Halte Profildaten und das Muster zur Trennung je Nutzer in `docs/data-model.md`, sofern vorhanden, oder in der technischen Übergabe fest; plane die Profilbereitstellung nach etabliertem Projektmuster. Funktionen mit nutzerbezogenen Daten hängen davon ab. Mache Authentifizierung nicht zur Voraussetzung, wenn das Produkt keine Konten benötigt.
 - Übergib Planung von Supabase-Schema, Auth, RLS, Storage und Edge Function an `$backend-dev-supabase`; die Initialisierung erfasst Produktverhalten und Feature-Abhängigkeiten, entwirft aber kein detailliertes SQL und implementiert kein Backend-Setup.
 - Stelle vor Abschluss der Feature-Map eine Frage zur Umgebungsstrategie: lokale Entwicklung mit Supabase CLI und unterstützter Laufzeit; getrennte gehostete Entwicklungs- und Produktionsprojekte; ein einzelnes gehostetes Projekt; oder Supabase Branching-/Preview-Umgebungen, sofern aktuell verfügbar und geeignet. Empfiehl lokale Entwicklung, wenn Rechner und Arbeitsweise sie unterstützen, andernfalls getrennte Entwicklungs- und Produktionsprojekte. Erkläre, dass bei einem einzelnen gehosteten Projekt Test- und Livedaten dasselbe Projekt nutzen. Nenne keine Tarifanforderungen oder Preise ohne Prüfung aktueller offizieller Dokumentation.
@@ -87,14 +87,14 @@ Ziehe für diese Entscheidungen die aktuellen Hinweise zu [lokaler Entwicklung m
 
 Wenn NestJS mit PostgreSQL gewählt wird:
 
-- Führe „Einrichtung der NestJS/PostgreSQL-Infrastruktur“ nicht als nutzerseitige Produktfunktion auf. Halte API- und Datenbankbereitstellung, lokale Dienste, Konfiguration und Migrationen als Setup-Abhängigkeiten für `$verify-setup` und `$backend-dev-nestjs-postgres` fest.
+- Führe „Einrichtung der NestJS/PostgreSQL-Infrastruktur“ nicht als nutzerseitige Produktfunktion auf. Halte API- und Datenbankbereitstellung, lokale Dienste, Konfiguration und Migrationen als Setup-Abhängigkeiten für `$project-verify-setup` und `$backend-dev-nestjs-postgres` fest.
 - Übergib API-Module, DTO-Validierung, Authentifizierung und Autorisierung, Datenbankschema und Migrationen sowie Backend-Verifikation an `$backend-dev-nestjs-postgres`.
 - Wende die vereinbarte Swagger/OpenAPI-Entscheidung an. Werden Swagger UI und OpenAPI-Dokumentendpunkt bereitgestellt, müssen sie geschützt und nicht öffentlich erreichbar sein; halte autorisierten Zugangsweg und Produktionsverhalten in der technischen Übergabe fest.
 - Dokumentiere die gewählte Datenbankstrategie für lokale, Entwicklungs-, Staging- und Produktionsumgebungen im Projektbrief oder der technischen Übergabe. Setze kein Produktionsziel voraus und lege keine Datenbankzugangsdaten offen.
 
 Wenn C# mit Microsoft SQL Server gewählt wird:
 
-- Führe „Einrichtung von C#-Backend/SQL Server“ nicht als nutzerseitige Produktfunktion auf. Halte .NET API, SQL Server, lokale Konfiguration und Migrations-Workflow als Setup-Abhängigkeiten für `$verify-setup` und `$backend-dev-csharp-sqlserver` fest.
+- Führe „Einrichtung von C#-Backend/SQL Server“ nicht als nutzerseitige Produktfunktion auf. Halte .NET API, SQL Server, lokale Konfiguration und Migrations-Workflow als Setup-Abhängigkeiten für `$project-verify-setup` und `$backend-dev-csharp-sqlserver` fest.
 - Übergib API-Struktur, SQL-Server-Schema und Datenzugriff, Migrationen, Authentifizierung und Autorisierung, die vereinbarte Swagger/OpenAPI-Wahl und Backend-Verifikation an `$backend-dev-csharp-sqlserver`.
 - Dokumentiere Zielversion von .NET, SQL-Server-Umgebung und Hostingmodell, etwa Windows Server/IIS, in der technischen Übergabe. Setze keine Windows-Authentifizierung, kein Azure-Hosting und keine Produktionszugangsdaten voraus.
 
@@ -180,4 +180,4 @@ Fasse am abschließenden Prüfpunkt Produktvision, Designsystemrichtung und Feat
 
 ## Übergabe
 
-Schreibe im Rahmen dieser Initialisierung keinen Anwendungsimplementierungscode, erstelle kein Projektgerüst und führe keine Codegeneratoren aus. Nachdem der Nutzer die Produktrichtung bestätigt hat, übergib für eine konkrete Feature- oder Meilenstein-Spec an `$spec-driven-development` und anschließend zur Implementierungsplanung an `$feature-planning`. Plattform-Skills können ausgewählt werden, sobald Zielplattform und Stack bekannt sind.
+Schreibe im Rahmen dieser Initialisierung keinen Anwendungsimplementierungscode, erstelle kein Projektgerüst und führe keine Codegeneratoren aus. Nachdem der Nutzer die Produktrichtung bestätigt hat, übergib für eine konkrete Feature- oder Meilenstein-Spec an `$spec-driven-development` und anschließend zur Implementierungsplanung an `$project-feature-planning`. Plattform-Skills können ausgewählt werden, sobald Zielplattform und Stack bekannt sind.

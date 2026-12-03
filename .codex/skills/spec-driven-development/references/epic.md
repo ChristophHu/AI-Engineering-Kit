@@ -37,4 +37,4 @@ Eine kompakte Zuordnung kann in bestehenden Artefakten oder Verweisen stehen:
 |---|---|---|---|
 | `REQ-01` | Beobachtbares Ergebnis und vorgesehene Prüfung | Verweis auf maßgeblichen Plan | Vorhandene Aufgabe oder Planschritt | Offen, erfüllt oder nicht erfüllt; Nachweis verlinken |
 
-Die Spec enthält das Was und Warum; `$feature-planning` und bei Bedarf `$planning-and-task-breakdown` führen denselben maßgeblichen Plan und dessen Aufgaben oder verlinken das vorhandene Aufgabensystem. `$implementation-review` dokumentiert tatsächliche Prüfungen und Abweichungen. Diese Tabelle ist optional und keine zweite Quelle für Aufgabenstatus.
+Die Spec enthält das Was und Warum; `$project-feature-planning` und bei Bedarf `$project-plan-and-tasks` führen denselben maßgeblichen Plan und dessen Aufgaben oder verlinken das vorhandene Aufgabensystem. `$implementation-review` dokumentiert tatsächliche Prüfungen und Abweichungen. Diese Tabelle ist optional und keine zweite Quelle für Aufgabenstatus.

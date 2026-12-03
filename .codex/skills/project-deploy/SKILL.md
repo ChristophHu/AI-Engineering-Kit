@@ -1,11 +1,11 @@
 ---
-name: deploy
+name: project-deploy
 description: Bereitet Release und Deployment eines bestehenden SwiftUI-, Next.js-, Angular- oder ASP.NET-Core-Projekts vor oder führt sie anhand der konfigurierten Ziele, Anbieter und CI/CD-Konventionen aus.
 ---
 
 # Deploy
 
-Nutze diesen Skill zur Vorbereitung eines Releases, zur Änderung der Deployment-Konfiguration oder zur Bereitstellung einer Anwendung. Folge bei größeren Änderungen der abgestimmten Spec und dem Plan; nutze `$feature-planning` und `$implementation-review`, wenn die Release-Arbeit einen nachvollziehbaren Plan und Verifikation benötigt.
+Nutze diesen Skill zur Vorbereitung eines Releases, zur Änderung der Deployment-Konfiguration oder zur Bereitstellung einer Anwendung. Folge bei größeren Änderungen der abgestimmten Spec und dem Plan; nutze `$project-feature-planning` und `$implementation-review`, wenn die Release-Arbeit einen nachvollziehbaren Plan und Verifikation benötigt.
 
 ## Bestehendes Release-Setup untersuchen
 
@@ -71,4 +71,4 @@ Nach einem autorisierten Deployment:
 4. Vergleiche Ergebnisse mit den Release-Kriterien. Folge bei fehlgeschlagenen Prüfungen dem geplanten Rückfall- oder Wiederherstellungsweg, sofern autorisiert; stoppe andernfalls und berichte Fehler und erforderliche Aktion.
 5. Berichte, was erstellt, bereitgestellt oder eingereicht wurde, wohin es ging, welche Prüfungen liefen, deren Ergebnisse und offene Risiken oder Folgearbeiten.
 
-Nutze `$verify-ui` für nutzerseitige Abläufe, soweit angemessen, und `$dsgvo`, wenn das Release die Verarbeitung personenbezogener Daten oder deren betrieblichen Umgang ändert. Behaupte niemals ein erfolgreiches Release oder Deployment, ohne den resultierenden Zustand der Umgebung beziehungsweise des Stores geprüft zu haben.
+Nutze `$app-verify-ui` für nutzerseitige Abläufe, soweit angemessen, und `$dsgvo`, wenn das Release die Verarbeitung personenbezogener Daten oder deren betrieblichen Umgang ändert. Behaupte niemals ein erfolgreiches Release oder Deployment, ohne den resultierenden Zustand der Umgebung beziehungsweise des Stores geprüft zu haben.

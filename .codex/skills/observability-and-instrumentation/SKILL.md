@@ -18,7 +18,7 @@ Observability ermöglicht es, anhand der ausgegebenen Telemetrie von außen zu b
 - Einen PR mit I/O, Wiederholungen, Queues oder dienstübergreifenden Aufrufen prüfen
 
 **Nicht verwenden für:**
-- Die Diagnose eines aktuell auftretenden Fehlers; nutze `debugging-and-error-recovery`
+- Die Diagnose eines aktuell auftretenden Fehlers; nutze `code-debugging-and-error-recovery`
 - Profiling und Optimierung bereits gemessener Langsamkeit; nutze `performance-optimization`
 - Monitoring-Checklisten und Rollback-Auslöser am Veröffentlichungstag; siehe `shipping-and-launch`. Dieser Skill behandelt die zugrunde liegende Instrumentierung.
 

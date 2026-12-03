@@ -10,7 +10,7 @@ Anforderungen werden zuerst als überprüfbares gewünschtes Verhalten beschrieb
 
 Bei App-Arbeiten erfasst die Spec mindestens die folgenden Punkte. Führe nicht relevante Punkte als „nicht relevant“ auf, statt sie stillschweigend auszulassen:
 
-- **Problem und Nutzen:** Für wen ist die App gedacht und wozu dient sie?
+- **Problem und Nutzen:** Für wen ist die App gedacht und wozu dient sie? Was für ein konkretes Problem soll dabei behoben werden?
 - **Ziel und Plattform:** Was soll die App zeigen oder tun? Für welche Geräte und Betriebssysteme ist sie bestimmt? Bei Apple-Apps die unterstützten Plattformen und iOS-/iPadOS-/macOS-Mindestversionen festhalten, soweit bekannt; bei Web-Apps relevante Browser und Zielgeräte.
 - **Nutzerablauf und Verhalten:** Was sieht der Nutzer beim Start beziehungsweise beim Einstieg? Welche weiteren Zustände, Aktionen, Lade-, Leer- oder Fehlerfälle sind relevant?
 - **Umfang:** Was gehört ausdrücklich zur Änderung, und was ist ausgeschlossen?
@@ -30,7 +30,7 @@ Untersuche die vorhandene Architektur und Konventionen. Leite aus jedem Abnahmek
 
 Prüfe über Spec, Plan und vorhandene Aufgaben hinweg einheitliche Begriffe, Kennungen und Schnittstellen. Verknüpfe wesentliche Anforderungen mit Kriterien, zuständigen Schritten und geplanten Prüfungen; reine Querschnitts- oder Verwaltungsaufgaben benötigen keine künstliche Zuordnung.
 
-**Ausgabe:** Ein maßgeblicher Plan pro Vorhaben mit Schritten, Verifikation und Rückverfolgbarkeit zu den Kriterien, beispielsweise `PLAN.md` am bestehenden Planungsort. Aufgaben und Status können im Plan stehen; ein vorhandenes Aufgabensystem wird stattdessen verlinkt, ohne einen zweiten Aufgabenstatus zu pflegen. Nutze `$feature-planning` als Einstieg und bei Bedarf `$planning-and-task-breakdown` zur detaillierten Zerlegung desselben Plans. Fremde Pläne und offene Aufgaben werden nicht überschrieben oder gelöscht; für ein neues Vorhaben kann ein eigener Plan am bestehenden Ort entstehen.
+**Ausgabe:** Ein maßgeblicher Plan pro Vorhaben mit Schritten, Verifikation und Rückverfolgbarkeit zu den Kriterien, beispielsweise `PLAN.md` am bestehenden Planungsort. Aufgaben und Status können im Plan stehen; ein vorhandenes Aufgabensystem wird stattdessen verlinkt, ohne einen zweiten Aufgabenstatus zu pflegen. Nutze `$project-feature-planning` als Einstieg und bei Bedarf `$project-plan-and-tasks` zur detaillierten Zerlegung desselben Plans. Fremde Pläne und offene Aufgaben werden nicht überschrieben oder gelöscht; für ein neues Vorhaben kann ein eigener Plan am bestehenden Ort entstehen.
 
 ### 3. Implement
 

@@ -5,7 +5,7 @@ description: Plant, implementiert oder prüft eine C#-ASP.NET-Core-Web-API mit M
 
 # Backend-Entwicklung mit C# und Microsoft SQL Server
 
-Nutze diesen Skill, wenn die Projektbeschreibung oder die bestehende Codebasis ein C#-Backend mit Microsoft SQL Server vorsieht. Verwende für Web-APIs die etablierte ASP.NET-Core-Version und das Anwendungsmodell des Projekts (Controller oder Minimal APIs); setze keine neue .NET-Version, kein ORM und keinen Identitäts- oder Hostinganbieter voraus. Folge bei größeren Änderungen der abgestimmten Spec und dem Plan; nutze `$spec-driven-development` und `$feature-planning`, wenn Anforderungen oder Umfang zuerst geklärt werden müssen.
+Nutze diesen Skill, wenn die Projektbeschreibung oder die bestehende Codebasis ein C#-Backend mit Microsoft SQL Server vorsieht. Verwende für Web-APIs die etablierte ASP.NET-Core-Version und das Anwendungsmodell des Projekts (Controller oder Minimal APIs); setze keine neue .NET-Version, kein ORM und keinen Identitäts- oder Hostinganbieter voraus. Folge bei größeren Änderungen der abgestimmten Spec und dem Plan; nutze `$spec-driven-development` und `$project-feature-planning`, wenn Anforderungen oder Umfang zuerst geklärt werden müssen.
 
 ## Bestehendes Projekt untersuchen
 
@@ -59,7 +59,7 @@ Wähle Prüfungen passend zur Änderung und zur bestehenden Repository-Konfigura
 - Veröffentlichungsausgabe und dokumentiertes Deployment-Ziel prüfen; auf Windows Server IIS- und Laufzeitkonfiguration sowie Anwendungspoolzugriff prüfen, ohne Geheimnisse preiszugeben.
 - Die Trennung lokaler, Entwicklungs-, Test- und Produktionsendpunkte anhand redigierter Kennungen oder boolescher Vergleiche bestätigen.
 
-Führe destruktive Resets, Produktionsmigrationen, Änderungen an Produktionsdaten oder Geheimnissen nicht ohne ausdrückliche Autorisierung für Umgebung und Aktion aus. Bevorzuge zunächst lokale oder Testprüfungen. Nutze `$verify-setup` für die Einsatzbereitschaft von SDK, Datenbank und Konfiguration, `$dsgvo` bei Verarbeitung personenbezogener Daten und `$deploy` für Release- oder Server-Deployment-Arbeiten. Berichte ausgeführte Prüfungen, offene Risiken und nicht ausgeführte Prüfungen.
+Führe destruktive Resets, Produktionsmigrationen, Änderungen an Produktionsdaten oder Geheimnissen nicht ohne ausdrückliche Autorisierung für Umgebung und Aktion aus. Bevorzuge zunächst lokale oder Testprüfungen. Nutze `$project-verify-setup` für die Einsatzbereitschaft von SDK, Datenbank und Konfiguration, `$dsgvo` bei Verarbeitung personenbezogener Daten und `$project-deploy` für Release- oder Server-Deployment-Arbeiten. Berichte ausgeführte Prüfungen, offene Risiken und nicht ausgeführte Prüfungen.
 
 ## Offizielle Microsoft-Dokumentation
 

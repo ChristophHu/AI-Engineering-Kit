@@ -5,7 +5,7 @@ description: Plant, implementiert oder prüft eine NestJS-API mit PostgreSQL ein
 
 # Backend-Entwicklung mit NestJS und PostgreSQL
 
-Nutze diesen Skill, wenn die Projektbeschreibung oder die bestehende Codebasis ein NestJS-Backend mit PostgreSQL vorsieht. Er eignet sich besonders für Webanwendungen mit separat betriebener API. Folge bei größeren Änderungen der abgestimmten Spec und dem Plan; nutze `$spec-driven-development` und `$feature-planning`, wenn Anforderungen oder Umfang zuerst geklärt werden müssen. Ersetze Supabase oder ein anderes bestehendes Backend nicht ohne ausdrückliche Projektentscheidung durch diesen Stack.
+Nutze diesen Skill, wenn die Projektbeschreibung oder die bestehende Codebasis ein NestJS-Backend mit PostgreSQL vorsieht. Er eignet sich besonders für Webanwendungen mit separat betriebener API. Folge bei größeren Änderungen der abgestimmten Spec und dem Plan; nutze `$spec-driven-development` und `$project-feature-planning`, wenn Anforderungen oder Umfang zuerst geklärt werden müssen. Ersetze Supabase oder ein anderes bestehendes Backend nicht ohne ausdrückliche Projektentscheidung durch diesen Stack.
 
 ## Wann verwenden
 
@@ -70,7 +70,7 @@ Wähle Prüfungen passend zur Änderung und zur bestehenden Repository-Konfigura
 - Backend-Build und Frontend-Integration gegen den API-Vertrag prüfen.
 - Bestätigen, dass die Umgebungskonfiguration die vorgesehene Datenbank verwendet, ohne URL oder Zugangsdaten offenzulegen.
 
-Führe destruktive Datenbank-Resets, Produktionsmigrationen, Änderungen an Produktionsdaten oder Geheimnissen nicht ohne ausdrückliche Autorisierung für Umgebung und Aktion aus. Bevorzuge zunächst lokale oder Testprüfungen. Nutze `$verify-setup` für die Einsatzbereitschaft von Laufzeit, CLI, Konfiguration und Umgebung, `$dsgvo` bei Verarbeitung personenbezogener Daten und `$deploy` für Release- und Deployment-Arbeiten. Berichte ausgeführte Prüfungen, offene Risiken und nicht ausgeführte Prüfungen.
+Führe destruktive Datenbank-Resets, Produktionsmigrationen, Änderungen an Produktionsdaten oder Geheimnissen nicht ohne ausdrückliche Autorisierung für Umgebung und Aktion aus. Bevorzuge zunächst lokale oder Testprüfungen. Nutze `$project-verify-setup` für die Einsatzbereitschaft von Laufzeit, CLI, Konfiguration und Umgebung, `$dsgvo` bei Verarbeitung personenbezogener Daten und `$project-deploy` für Release- und Deployment-Arbeiten. Berichte ausgeführte Prüfungen, offene Risiken und nicht ausgeführte Prüfungen.
 
 ## Offizielle Dokumentation
 

@@ -1,5 +1,5 @@
 ---
-name: verify-setup
+name: project-verify-setup
 description: Prüft lokale Entwicklungsvoraussetzungen, Backend-Werkzeuge, Konfiguration und Umgebungstrennung einer bestehenden App, ohne Geheimnisse offenzulegen.
 ---
 

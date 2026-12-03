@@ -1,5 +1,5 @@
 ---
-name: incremental-implementation
+name: implementation-incremental
 description: Setzt Änderungen schrittweise in kleinen, überprüfbaren Einheiten um. Nutze den Skill für dateiübergreifende Änderungen, geplante Aufgaben, Feature Flags oder Arbeiten, die für einen einzelnen Schritt zu umfangreich erscheinen.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: debugging-and-error-recovery
+name: code-debugging-and-error-recovery
 description: Leitet eine systematische Ursachenanalyse und Fehlerbehebung an. Nutze den Skill bei fehlgeschlagenen Tests oder Builds, unerwartetem Verhalten und Regressionen, um Ursachen nachvollziehbar zu ermitteln und zu beheben.
 ---
 

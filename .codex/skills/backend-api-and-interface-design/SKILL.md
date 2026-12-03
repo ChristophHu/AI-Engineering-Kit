@@ -1,5 +1,5 @@
 ---
-name: api-and-interface-design
+name: backend-api-and-interface-design
 description: Leitet den Entwurf stabiler APIs und Schnittstellen an. Nutze den Skill für REST- oder GraphQL-Endpunkte, Modulgrenzen, Typverträge und Schnittstellen zwischen Frontend und Backend.
 ---
 

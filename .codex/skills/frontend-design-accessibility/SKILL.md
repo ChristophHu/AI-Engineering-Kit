@@ -7,7 +7,7 @@ description: Gestaltet oder prüft Oberflächen nativer Apple- und Web-Apps hins
 
 Nutze diesen Skill beim Erstellen oder Prüfen von App-Oberflächen, Interaktionsmustern oder Barrierefreiheit. Er umfasst SwiftUI- und browserbasierte Oberflächen und gibt weder eine visuelle Marke vor noch ersetzt er die nativen Konventionen der Plattform.
 
-Nutze für native SwiftUI-Oberflächen auf iOS und iPadOS zusätzlich `$native-ios-design`; wende bei macOS nur dessen plattformübergreifende Hinweise an, die zu den macOS-Konventionen passen. Beachte die unterstützten Betriebssystemversionen und das bestehende Design des Projekts, insbesondere vor der Verwendung von Liquid-Glass-APIs.
+Nutze für native SwiftUI-Oberflächen auf iOS und iPadOS zusätzlich `$design-iso-native`; wende bei macOS nur dessen plattformübergreifende Hinweise an, die zu den macOS-Konventionen passen. Beachte die unterstützten Betriebssystemversionen und das bestehende Design des Projekts, insbesondere vor der Verwendung von Liquid-Glass-APIs.
 
 ## Vor der Gestaltung prüfen
 
@@ -30,4 +30,4 @@ Prüfe für betroffene Ansichten und Abläufe die relevanten Bereiche:
 
 Berichte konkrete Befunde je Ansicht oder Komponente und beschreibe ihre Auswirkung auf Nutzer. Nimm gezielte Änderungen passend zum bestehenden Designsystem vor; vermeide nicht beauftragte Neugestaltungen und die Einführung einer neuen Komponentenbibliothek.
 
-Nutze `$verify-ui`, um praktische UI-Prüfungen auszuwählen und zu dokumentieren, wenn die Aufgabe eine Verifikation umfasst.
+Nutze `$app-verify-ui`, um praktische UI-Prüfungen auszuwählen und zu dokumentieren, wenn die Aufgabe eine Verifikation umfasst.

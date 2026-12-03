@@ -185,7 +185,7 @@ hinzufügen             Spalten beschreiben      separat entfernen
 4. **Lesezugriffe umstellen.** Die App liest `full_name` und schreibt weiterhin beide Spalten. Deployen und beobachten.
 5. **Contract.** `name` nicht mehr beschreiben und die Spalte in einem *späteren, separaten* Deployment entfernen.
 
-Die Phasen sind getrennt deploybar. Funktioniert Schritt 4 nicht, kann im Beispiel der Code zurückgenommen werden, während `full_name` weiterhin befüllt wird. Nach dem Entfernen einer Spalte ist dagegen gegebenenfalls eine Wiederherstellung oder Vorwärtskorrektur erforderlich; ein Schema-Rollback stellt gelöschte Daten nicht selbst wieder her. Behandle jede Phase als kleines vertikales Teilstück; siehe `incremental-implementation`.
+Die Phasen sind getrennt deploybar. Funktioniert Schritt 4 nicht, kann im Beispiel der Code zurückgenommen werden, während `full_name` weiterhin befüllt wird. Nach dem Entfernen einer Spalte ist dagegen gegebenenfalls eine Wiederherstellung oder Vorwärtskorrektur erforderlich; ein Schema-Rollback stellt gelöschte Daten nicht selbst wieder her. Behandle jede Phase als kleines vertikales Teilstück; siehe `implementation-incremental`.
 
 **Regeln:**
 - **Zuerst ergänzen, destruktive Schritte zuletzt und separat.** Ergänzungen wie nullable-Spalten, Tabellen und Indizes können in Deployments erfolgen; Entfernen und Umbenennen erhalten ein eigenes Deployment, *nachdem* kein Code mehr die alte Struktur referenziert.

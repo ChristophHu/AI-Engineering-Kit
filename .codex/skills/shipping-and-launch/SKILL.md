@@ -19,7 +19,7 @@ Bereite Deployments mit Monitoring, Rücknahmeplan und klaren Erfolgskriterien v
 
 ## Checkliste vor dem Launch
 
-Wähle die anwendbaren Prüfungen anhand von Plattform, Architektur, Betriebsmodell, Releaseumfang und vereinbarten Anforderungen. Kennzeichne jeden nicht zutreffenden Punkt als „nicht anwendbar“ mit kurzer Begründung; melde nicht verfügbare, fehlgeschlagene oder nicht ausgeführte Pflichtprüfungen als offen. Berücksichtige bestehende Projektprüfungen und tatsächlich vereinbarte Ausnahmen. Die nachfolgenden Punkte zu Browsern, Webseiten und Webmetriken gelten nur für zutreffende Weboberflächen; ein reines Backend oder eine native Apple-App benötigt stattdessen passende Dienst-, Simulator-, Geräte- oder Plattformprüfungen gemäß `$verify-ui`, `$deploy` und den Projektvorgaben.
+Wähle die anwendbaren Prüfungen anhand von Plattform, Architektur, Betriebsmodell, Releaseumfang und vereinbarten Anforderungen. Kennzeichne jeden nicht zutreffenden Punkt als „nicht anwendbar“ mit kurzer Begründung; melde nicht verfügbare, fehlgeschlagene oder nicht ausgeführte Pflichtprüfungen als offen. Berücksichtige bestehende Projektprüfungen und tatsächlich vereinbarte Ausnahmen. Die nachfolgenden Punkte zu Browsern, Webseiten und Webmetriken gelten nur für zutreffende Weboberflächen; ein reines Backend oder eine native Apple-App benötigt stattdessen passende Dienst-, Simulator-, Geräte- oder Plattformprüfungen gemäß `$app-verify-ui`, `$project-deploy` und den Projektvorgaben.
 
 ### Codequalität
 

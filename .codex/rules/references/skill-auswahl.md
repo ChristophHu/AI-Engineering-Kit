@@ -4,9 +4,9 @@ Wähle Skills anhand von Auftrag, Projektzustand und Plattform. Lies die jeweili
 
 ## Einstieg
 
-- **Neues Projekt oder noch unklare Produktidee:** `$init` koordiniert den Einstieg. Es nutzt `$interview-me` und `$idea-refine` nur bei Bedarf, erhält `.codex/IDEA.md` und übernimmt bereits abgeschlossene Ideenschärfung ohne Wiederholung.
-- **Bestehendes Projekt mit neuer oder noch unklarer Feature-Idee oder konkreter Funktion:** Nutze `$spec-driven-development` als Einstieg; bei unklaren Feature-Ideen zieht dieser Skill bei Bedarf `$idea-refine` zur Schärfung heran. Folge bei Bedarf mit `$feature-planning` und `$planning-and-task-breakdown`. Eine erneute Projektinitialisierung ist nicht erforderlich.
-- **Fehler, Review oder andere konkrete Aufgabe:** Wähle den passenden Skill direkt, beispielsweise `$debugging-and-error-recovery` oder `$code-review-and-quality`.
+- **Neues Projekt oder noch unklare Produktidee:** `$project-init` koordiniert den Einstieg. Es nutzt `$project-interview` und `$project-idea-refine` nur bei Bedarf, erhält `.codex/IDEA.md` und übernimmt bereits abgeschlossene Ideenschärfung ohne Wiederholung.
+- **Bestehendes Projekt mit neuer oder noch unklarer Feature-Idee oder konkreter Funktion:** Nutze `$spec-driven-development` als Einstieg; bei unklaren Feature-Ideen zieht dieser Skill bei Bedarf `$project-idea-refine` zur Schärfung heran. Folge bei Bedarf mit `$project-feature-planning` und `$project-plan-and-tasks`. Eine erneute Projektinitialisierung ist nicht erforderlich.
+- **Fehler, Review oder andere konkrete Aufgabe:** Wähle den passenden Skill direkt, beispielsweise `$code-debugging-and-error-recovery` oder `$code-review-and-quality`.
 
 ## Auswahl nach Aufgabe
 
@@ -14,15 +14,15 @@ Wähle Skills anhand von Auftrag, Projektzustand und Plattform. Lies die jeweili
 | --- | --- |
 | Qualitätsziele festlegen | `$constraint-driven-development`, wenn benötigt und noch nicht vereinbart |
 | Kontext und belastbare Quellen | `$context-engineering`, `$source-driven-development` |
-| Inkrementelle Umsetzung | `$incremental-implementation`, `$implementation-review` |
+| Inkrementelle Umsetzung | `$implementation-incremental`, `$implementation-review` |
 | Web-Oberfläche | `$app-dev-nextjs` oder `$app-dev-angular`; bei Bedarf `$frontend-ui-engineering` und `$frontend-design-accessibility` |
-| Native Apple-Oberfläche | `$app-dev-swiftui`, `$frontend-design-accessibility` und bei iOS/iPadOS `$native-ios-design`; für macOS nur dessen passende plattformübergreifende Hinweise |
-| Backend und Schnittstellen | `$api-and-interface-design` und je nach vereinbarter Architektur `$backend-dev-supabase`, `$backend-dev-nestjs-postgres`, `$backend-dev-csharp-sqlserver` oder `$backend-dev-sqlite-data` |
-| Tests und Prüfung | `$test-driven-development` für passende Verhaltensänderungen; `$verify-ui` für plattformbezogene UI-Prüfung. `$browser-testing-with-devtools` gilt für Web-Inhalte und setzt einen verfügbaren Server voraus. Native iOS-/iPadOS-Apps mit Simulator oder Gerät, macOS-Apps in der nativen Testumgebung prüfen. |
+| Native Apple-Oberfläche | `$app-dev-swiftu`, `$frontend-design-accessibility` und bei iOS/iPadOS `$design-iso-native`; für macOS nur dessen passende plattformübergreifende Hinweise |
+| Backend und Schnittstellen | `$backend-api-and-interface-design` und je nach vereinbarter Architektur `$backend-dev-supabase`, `$backend-dev-nestjs-postgres`, `$backend-dev-csharp-sqlserver` oder `$backend-dev-sqlite-data` |
+| Tests und Prüfung | `$test-driven-development` für passende Verhaltensänderungen; `$app-verify-ui` für plattformbezogene UI-Prüfung. `$test-browser-with-devtools` gilt für Web-Inhalte und setzt einen verfügbaren Server voraus. Native iOS-/iPadOS-Apps mit Simulator oder Gerät, macOS-Apps in der nativen Testumgebung prüfen. |
 | Sicherheit, Datenschutz und Leistung | Bei Bedarf `$security-and-hardening`, `$dsgvo` oder `$performance-optimization` |
 | Überprüfung und Vereinfachung | `$code-review-and-quality`, bei Bedarf `$doubt-driven-development` oder `$code-simplification` |
 | Git und Versionierung | `$git-workflow-and-versioning` für Git-Bootstrap, sicheres Staging, Commits, Branches, Historie, Pull Requests und Versionierung. Projektkonventionen, vorhandene Änderungen und Autorisierung beachten. |
-| Auslieferung und Betrieb | Nach Bedarf `$ci-cd-and-automation`, `$observability-and-instrumentation`, `$documentation-and-adrs`, `$deprecation-and-migration`, `$shipping-and-launch` oder `$deploy` |
+| Auslieferung und Betrieb | Nach Bedarf `$ci-cd-and-automation`, `$observability-and-instrumentation`, `$documentation-and-adrs`, `$deprecation-and-migration`, `$shipping-and-launch` oder `$project-deploy` |
 
 ## Arbeitsweise
 

@@ -37,9 +37,9 @@ Das Installationsskript startet keinen Agenten. Öffne nach erfolgreicher Instal
 
 Gib dem Agenten anschließend beispielsweise diesen Auftrag:
 
-> Beginne mit `$init` die Arbeit an diesem Projekt und prüfe zuerst Git gemäß dem installierten Git-Workflow. Nutze `.codex/IDEA.md` als ursprüngliche Projektidee.
+> Beginne mit `$project-init` die Arbeit an diesem Projekt und prüfe zuerst Git gemäß dem installierten Git-Workflow. Nutze `.codex/IDEA.md` als ursprüngliche Projektidee.
 
-Der erste Agent prüft Git wie oben beschrieben. `$init` liest `.codex/IDEA.md`, klärt bei Bedarf die Absicht mit `$interview-me` und nutzt für eine noch offene Ideenschärfung `$idea-refine`. Dieser erstellt nach der Abstimmung die konkrete Ausarbeitung in `.codex/PROJECT.md` und verweist auf die erhaltene ursprüngliche Idee. Ist die Ideenschärfung bereits abgeschlossen, übernimmt `$init` das Ergebnis ohne Wiederholung. Eine vorhandene Projektdatei wird vor Änderungen gelesen und abgeglichen. Anschließend ergänzt `$init` nur noch fehlende Angaben für Produktvision, Designrichtung und Prioritäten und legt die Ergebnisse dem Nutzer zur Bestätigung vor. Für die vereinbarte Aufgabe folgen `$spec-driven-development` und `$feature-planning`; danach die vereinbarte Umsetzung und passende Verifikation. Die [Skill-Auswahl](.codex/rules/references/skill-auswahl.md) hilft auch bei späteren Aufgaben, ohne das Projekt erneut zu initialisieren.
+Der erste Agent prüft Git wie oben beschrieben. `$project-init` liest `.codex/IDEA.md`, klärt bei Bedarf die Absicht mit `$project-interview` und nutzt für eine noch offene Ideenschärfung `$project-idea-refine`. Dieser erstellt nach der Abstimmung die konkrete Ausarbeitung in `.codex/PROJECT.md` und verweist auf die erhaltene ursprüngliche Idee. Ist die Ideenschärfung bereits abgeschlossen, übernimmt `$project-init` das Ergebnis ohne Wiederholung. Eine vorhandene Projektdatei wird vor Änderungen gelesen und abgeglichen. Anschließend ergänzt `$project-init` nur noch fehlende Angaben für Produktvision, Designrichtung und Prioritäten und legt die Ergebnisse dem Nutzer zur Bestätigung vor. Für die vereinbarte Aufgabe folgen `$spec-driven-development` und `$project-feature-planning`; danach die vereinbarte Umsetzung und passende Verifikation. Die [Skill-Auswahl](.codex/rules/references/skill-auswahl.md) hilft auch bei späteren Aufgaben, ohne das Projekt erneut zu initialisieren.
 
 ## Ablauf
 
@@ -53,7 +53,7 @@ Für kleine, eindeutige Aufgaben kann Codex Spec und Plan knapp halten. Bei Änd
 ## Inhalt
 
 - `.codex/IDEA.md` – ursprüngliche Projektidee (wird vom Installer angelegt)
-- `.codex/PROJECT.md` – mit `$idea-refine` konkretisierte Projektbeschreibung mit Bezug auf die ursprüngliche Idee
+- `.codex/PROJECT.md` – mit `$project-idea-refine` konkretisierte Projektbeschreibung mit Bezug auf die ursprüngliche Idee
 - `.codex/agents/` – projektbezogene Agentenprofile für Exploration, Planung, Umsetzung, Review und Backend-Arbeit
 - `.codex/rules/WORKFLOW.md` – Phasen, Übergänge und Artefakte
 - `.codex/rules/RULES.md` – projektweite Arbeitsregeln
@@ -62,9 +62,9 @@ Für kleine, eindeutige Aufgaben kann Codex Spec und Plan knapp halten. Bei Änd
 - `.codex/rules/templates/` – Spec-, Plan-, Verifikations- und Backend-Entscheidungsvorlagen
 - `.codex/ai-engineering/references/` – gemeinsame Checklisten und Referenzen, deren Pfade vom Projektstamm ausgehen
 - `.codex/skills/` – Projektinitialisierung, Setup-Verifikation, Git-Skill, Spec-/Planungs-, Supabase-, NestJS/PostgreSQL-, C#/SQL-Server- und SQLite-Datenspeicher-Skills, DSGVO- und Deploy-Skills, Entwicklungs-Skills für SwiftUI, Next.js und Angular sowie gemeinsame UI-Accessibility- und UI-Verifikations-Skills
-- `$init` – Discovery-Interview, Produktvision, priorisierte Feature-Map und Design-System vor der Implementierung
+- `$project-init` – Discovery-Interview, Produktvision, priorisierte Feature-Map und Design-System vor der Implementierung
 - `install.sh` – idempotente, konfliktbewusste Integration
 
-Nach Installation kann ein Skill mit `$init`, `$spec-driven-development`, `$feature-planning`, `$verify-setup` oder `$implementation-review` aufgerufen werden.
+Nach Installation kann ein Skill mit `$project-init`, `$spec-driven-development`, `$project-feature-planning`, `$project-verify-setup` oder `$implementation-review` aufgerufen werden.
 
 `$spec-driven-development` nutzt EPIC als an Umfang und Risiko angepasste Hilfe zum Erstellen und Prüfen von Anforderungen. Für größere Vorhaben verbindet der Ablauf Anforderungen, Plan und Nachweise; das vertiefte Review und eine optionale Bewertung sind in der [EPIC-Referenz](.codex/skills/spec-driven-development/references/epic.md) beschrieben. Kleine eindeutige Änderungen bleiben kompakt.

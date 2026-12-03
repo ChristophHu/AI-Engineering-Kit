@@ -186,7 +186,7 @@ Agent behebt den Fehler → pusht → CI läuft erneut
 ```
 Lint-Fehler → Agent führt `npm run lint -- --fix` aus und committet
 Typfehler   → Agent liest die Fehlerstelle und korrigiert den Typ
-Testfehler  → Agent folgt dem Skill debugging-and-error-recovery
+Testfehler  → Agent folgt dem Skill code-debugging-and-error-recovery
 Build-Fehler → Agent prüft Konfiguration und Abhängigkeiten
 ```
 

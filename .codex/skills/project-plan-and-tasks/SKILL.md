@@ -1,11 +1,11 @@
 ---
-name: planning-and-task-breakdown
+name: project-plan-and-tasks
 description: Zerlegt Arbeit in geordnete, umsetzbare Aufgaben. Nutze den Skill bei einer Spec oder klaren Anforderungen, für umfangreiche Aufgaben, zur Umfangsschätzung oder zur Planung paralleler Arbeit.
 ---
 
 # Planung und Aufgabenzerlegung
 
-Bei der Planung einer abgestimmten Spec ist `$feature-planning` der Einstieg. Nutze diesen Skill bei Bedarf für die detaillierte Aufgabenzerlegung desselben maßgeblichen Plans, gemäß `.codex/rules/WORKFLOW.md`. Bewahre vorhandene Projektkonventionen und erstelle keine parallelen Planungs- oder Statuslisten.
+Bei der Planung einer abgestimmten Spec ist `$project-feature-planning` der Einstieg. Nutze diesen Skill bei Bedarf für die detaillierte Aufgabenzerlegung desselben maßgeblichen Plans, gemäß `.codex/rules/WORKFLOW.md`. Bewahre vorhandene Projektkonventionen und erstelle keine parallelen Planungs- oder Statuslisten.
 
 ## Überblick
 

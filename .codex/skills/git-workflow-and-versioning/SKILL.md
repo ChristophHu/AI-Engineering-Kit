@@ -299,7 +299,7 @@ Verwende für genutzte Software `MAJOR.MINOR.PATCH` und beachte die Bedeutung de
   PATCH  Abwärtskompatible Fehlerkorrektur — Upgrade möglich
 ```
 
-Die Versionsnummer ist eine Zusicherung; der Code muss dazu passen. Ein „patch“, der Verhalten ändert, von dem Nutzer abhängen, ist eine inkompatible Änderung (Hyrum's Law; siehe `api-and-interface-design`). Ist unklar, ob eine Änderung inkompatibel ist, gehe davon aus.
+Die Versionsnummer ist eine Zusicherung; der Code muss dazu passen. Ein „patch“, der Verhalten ändert, von dem Nutzer abhängen, ist eine inkompatible Änderung (Hyrum's Law; siehe `backend-api-and-interface-design`). Ist unklar, ob eine Änderung inkompatibel ist, gehe davon aus.
 
 ### Release taggen und Tag als maßgebliche Quelle verwenden
 

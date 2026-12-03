@@ -7,7 +7,7 @@ description: Plant, implementiert oder prüft Supabase-Änderungen an Datenbank,
 
 Kläre vor Erstellung eines Backends gemäß `.codex/rules/ARCHITECTURE.md` Backend-Art und Hostingvorgaben. Supabase allein erfordert weder eine Swagger-Entscheidung noch eine Swagger-Implementierung. Wird zusätzlich eine separate NestJS- oder C#-API gewählt, gelten deren Regeln zur Swagger-Entscheidung und zum Schutz. Schütze tatsächlich bereitgestellte Swagger UI und OpenAPI-Dokumente vor öffentlichem und unberechtigtem Zugriff.
 
-Nutze diesen Skill, wenn ein Projekt Supabase für Backend-Funktionen verwendet. Er unterstützt Clients mit SwiftUI, Next.js und Angular. Folge bei größeren Änderungen der abgestimmten Spec und dem Plan; nutze `$spec-driven-development` und `$feature-planning`, wenn Anforderungen oder Umfang zuerst geklärt werden müssen.
+Nutze diesen Skill, wenn ein Projekt Supabase für Backend-Funktionen verwendet. Er unterstützt Clients mit SwiftUI, Next.js und Angular. Folge bei größeren Änderungen der abgestimmten Spec und dem Plan; nutze `$spec-driven-development` und `$project-feature-planning`, wenn Anforderungen oder Umfang zuerst geklärt werden müssen.
 
 ## Wann verwenden
 
@@ -29,7 +29,7 @@ Nutze diesen Skill, wenn ein Projekt Supabase für Backend-Funktionen verwendet.
 4. Ermittle lokale, Entwicklungs-, Staging-/Preview- und Produktionsprojekte. Stelle vor Ausführung von Befehlen fest, welche Datenbank und Zugangsdaten sie verwenden. Gib geheime Werte niemals aus, committe sie nicht und lege sie nicht offen.
 5. Ziehe die aktuelle offizielle Supabase-Dokumentation hinzu, wenn das Verhalten von CLI-/SDK-Version, Postgres-Version, Sicherheitsfunktionen oder Anbieterkonfiguration abhängt.
 
-Nutze `$verify-setup`, wenn die Einsatzbereitschaft von lokaler Laufzeit, CLI, Konfiguration, vorhandenen Zugangsdaten oder Umgebungstrennung geprüft werden muss.
+Nutze `$project-verify-setup`, wenn die Einsatzbereitschaft von lokaler Laufzeit, CLI, Konfiguration, vorhandenen Zugangsdaten oder Umgebungstrennung geprüft werden muss.
 
 ## Datenbankschema und Migrationen
 
@@ -80,7 +80,7 @@ Wähle Prüfungen passend zur Änderung und zur bestehenden Testumgebung. Releva
 
 Schemaänderungen auf entfernten Systemen, Änderungen an Produktionsdaten oder Geheimnissen und destruktive Reset-Befehle können externe oder irreversible Auswirkungen haben. Führe sie nur aus, wenn der Nutzer Umgebung und Aktion ausdrücklich autorisiert hat. Bevorzuge zunächst lokale Verifikation; leite eine Autorisierung nicht aus einem Auftrag zur Codeimplementierung ab.
 
-Nutze `$dsgvo`, wenn personenbezogene Daten verarbeitet werden, und `$deploy`, wenn Supabase-Änderungen Teil eines Releases sind. Berichte ausgeführte Prüfungen, offene Risiken und nicht ausgeführte Prüfungen.
+Nutze `$dsgvo`, wenn personenbezogene Daten verarbeitet werden, und `$project-deploy`, wenn Supabase-Änderungen Teil eines Releases sind. Berichte ausgeführte Prüfungen, offene Risiken und nicht ausgeführte Prüfungen.
 
 ## Offizielle Dokumentation
 

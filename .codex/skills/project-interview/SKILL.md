@@ -1,5 +1,5 @@
 ---
-name: interview-me
+name: project-interview
 description: Ermittelt durch einzelne Fragen, was der Nutzer tatsächlich erreichen möchte, bis die zugrunde liegende Absicht mit etwa 95 % Sicherheit verstanden ist. Nutze den Skill bei unklaren Anforderungen, ausdrücklicher Bitte um ein Interview oder wenn vor Planung, Spec oder Code unbemerkte Annahmen getroffen werden.
 ---
 
@@ -11,11 +11,11 @@ Was Menschen anfragen und was sie tatsächlich wollen, kann auseinanderfallen. S
 
 Diese Lücke lässt sich am einfachsten erkennen, bevor Plan, Spec oder Code existieren. Nach Beginn der Umsetzung verursachen Änderungen Aufwand und eine ungeeignete Lösung kann als „gut genug“ akzeptiert und damit festgeschrieben werden.
 
-Dieser Skill klärt die Lücke frühzeitig. Andere Skills der Definitionsphase setzen voraus, dass das Ziel ungefähr bekannt ist: `idea-refine` entwickelt Varianten, `spec-driven-development` dokumentiert Anforderungen und `doubt-driven-development` prüft einen entworfenen Plan kritisch. Interview-me setzt davor an: Stelle jeweils eine Frage mit deiner begründeten Vermutung, bis du die Antwort des Nutzers vorhersehen kannst.
+Dieser Skill klärt die Lücke frühzeitig. Andere Skills der Definitionsphase setzen voraus, dass das Ziel ungefähr bekannt ist: `project-idea-refine` entwickelt Varianten, `spec-driven-development` dokumentiert Anforderungen und `doubt-driven-development` prüft einen entworfenen Plan kritisch. Interview-me setzt davor an: Stelle jeweils eine Frage mit deiner begründeten Vermutung, bis du die Antwort des Nutzers vorhersehen kannst.
 
 ## Wann verwenden
 
-Bei der Projektinitialisierung ist `$init` der Einstiegspunkt und koordiniert dieses Interview nur, wenn Absicht oder wesentliche Anforderungen noch unklar sind. Berücksichtige die ursprüngliche `.codex/IDEA.md`, eine vorhandene `.codex/PROJECT.md` und bereits im Gespräch genannte Informationen. Stelle jeweils eine Frage und wiederhole keine geklärten Entscheidungen. Gib die geklärte Absicht an `$init` zurück; dieser koordiniert `$idea-refine`, sofern die Schärfung noch nicht abgeschlossen ist.
+Bei der Projektinitialisierung ist `$project-init` der Einstiegspunkt und koordiniert dieses Interview nur, wenn Absicht oder wesentliche Anforderungen noch unklar sind. Berücksichtige die ursprüngliche `.codex/IDEA.md`, eine vorhandene `.codex/PROJECT.md` und bereits im Gespräch genannte Informationen. Stelle jeweils eine Frage und wiederhole keine geklärten Entscheidungen. Gib die geklärte Absicht an `$project-init` zurück; dieser koordiniert `$project-idea-refine`, sofern die Schärfung noch nicht abgeschlossen ist.
 
 Nutze diesen Skill, wenn:
 
@@ -121,7 +121,7 @@ Stelle das konkrete Verständnis vor und akzeptiere eine im Kontext klare Bestä
 Wenn der Nutzer die Absichtserklärung im Kontext klar bestätigt:
 
 1. **Gib die bestätigte Absichtserklärung aus.**
-2. Gib während `$init` die bestätigte Absicht zurück; verwende `$idea-refine` nur, wenn die Schärfung noch nicht abgeschlossen ist. Beachte ausdrückliche Stoppwünsche und offene Entscheidungen und wiederhole keine bestätigten Antworten.
+2. Gib während `$project-init` die bestätigte Absicht zurück; verwende `$project-idea-refine` nur, wenn die Schärfung noch nicht abgeschlossen ist. Beachte ausdrückliche Stoppwünsche und offene Entscheidungen und wiederhole keine bestätigten Antworten.
 3. Befolge bei eigenständigem Aufruf die bestehenden Nutzeranweisungen für den nächsten Schritt; frage nur bei unklarer nächster Handlung oder wesentlicher Entscheidung nach.
 
 ### Abbruch bei 95 % Sicherheit
@@ -144,7 +144,7 @@ Wenn der Nutzer die Absicht dauerhaft festhalten möchte, etwa für mehrere Sitz
 
 Ein kurzer Vergleich:
 
-**Ohne `interview-me`:**
+**Ohne `project-interview`:**
 
 ```
 User:  build me a dashboard for our metrics
@@ -153,7 +153,7 @@ Agent: <starts proposing chart libraries and layouts>
 
 Der Agent nimmt Zielgruppe, Kennzahlen, Bedeutung von „unser Team“ und Erfolgskriterien an, obwohl diese nicht genannt wurden. Jede Annahme kann am Bedarf vorbeigehen.
 
-**Mit `interview-me`:**
+**Mit `project-interview`:**
 
 ```
 User: build me a dashboard for our metrics
@@ -182,9 +182,9 @@ Nach zwei Fragen zeigt sich, dass eigentlich eine Liste benötigt wird. Ein Dash
 
 ## Zusammenspiel mit anderen Skills
 
-- **`init` / `idea-refine`**: Bei der Initialisierung koordiniert `$init` ein optionales Interview und nur bei noch ausstehender Schärfung `$idea-refine`, das `.codex/IDEA.md` zu `.codex/PROJECT.md` ausarbeitet.
+- **`project-init` / `project-idea-refine`**: Bei der Initialisierung koordiniert `$project-init` ein optionales Interview und nur bei noch ausstehender Schärfung `$project-idea-refine`, das `.codex/IDEA.md` zu `.codex/PROJECT.md` ausarbeitet.
 - **`spec-driven-development`**: Übergib eine konkrete, bestätigte Absicht zur Dokumentation an `spec-driven-development`.
-- **`feature-planning` / `planning-and-task-breakdown`**: Nach der Spec führt `$feature-planning` die Planung; nutze `$planning-and-task-breakdown`, wenn eine detaillierte Zerlegung im selben maßgeblichen Plan hilfreich ist.
+- **`project-feature-planning` / `project-plan-and-tasks`**: Nach der Spec führt `$project-feature-planning` die Planung; nutze `$project-plan-and-tasks`, wenn eine detaillierte Zerlegung im selben maßgeblichen Plan hilfreich ist.
 - **`doubt-driven-development`**: Interview-me klärt die Absicht vor Entscheidungen; doubt-driven prüft Ergebnisse nach Entscheidungen kritisch.
 - **`source-driven-development`**: Interview-me klärt Nutzerwünsche; SDD überprüft Fakten zu Frameworks.
 
@@ -217,7 +217,7 @@ Nach zwei Fragen zeigt sich, dass eigentlich eine Liste benötigt wird. Ein Dash
 
 ## Überprüfung
 
-Nach Anwendung von interview-me:
+Nach Anwendung von project-interview:
 
 - [ ] Im ersten Beitrag wurde eine ausdrückliche Hypothese mit Sicherheitswert genannt
 - [ ] Für jeden Wert unter etwa 70 % wurde in einer Zeile genannt, was fehlt oder unklar ist
@@ -226,5 +226,5 @@ Nach Anwendung von interview-me:
 - [ ] Eine konkrete Zusammenfassung mit Ergebnis, Nutzer, Anlass, Erfolg, Einschränkung und Ausschlüssen wurde vorgelegt
 - [ ] Der Nutzer hat die Absicht im Kontext klar bestätigt oder korrigiert
 - [ ] Beim Abschluss konnte der Agent die Reaktionen auf die nächsten drei Fragen vorhersagen
-- [ ] Die bestätigte Absicht wurde ohne Wiederholung geklärter Fragen an `$init` oder den nächsten autorisierten Schritt übergeben
-- [ ] Eine Übergabe an nachgelagerte Skills (`idea-refine`, `spec-driven-development`) bezieht sich auf die bestätigte Absicht
+- [ ] Die bestätigte Absicht wurde ohne Wiederholung geklärter Fragen an `$project-init` oder den nächsten autorisierten Schritt übergeben
+- [ ] Eine Übergabe an nachgelagerte Skills (`project-idea-refine`, `spec-driven-development`) bezieht sich auf die bestätigte Absicht

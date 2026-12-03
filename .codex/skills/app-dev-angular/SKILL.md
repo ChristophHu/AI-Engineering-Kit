@@ -5,7 +5,7 @@ description: Plant, implementiert oder prüft Funktionen einer bestehenden Angul
 
 # Angular-App-Entwicklung
 
-Nutze diesen Skill für Arbeiten in einem Angular-Projekt. Beginne mit der abgestimmten Spec und dem Plan, sofern vorhanden; nutze bei größeren Aufgaben zuerst `$spec-driven-development` und `$feature-planning`.
+Nutze diesen Skill für Arbeiten in einem Angular-Projekt. Beginne mit der abgestimmten Spec und dem Plan, sofern vorhanden; nutze bei größeren Aufgaben zuerst `$spec-driven-development` und `$project-feature-planning`.
 
 ## Projekt vor Änderungen untersuchen
 
@@ -31,4 +31,4 @@ Halte Komponenten und Services mit bestehenden Zuständigkeiten konsistent. Aktu
 
 ## UI-Verifikation übergeben
 
-Nutze bei UI-Änderungen `$frontend-design-accessibility` für eine gezielte Qualitätsprüfung und `$verify-ui` zur Auswahl und Dokumentation relevanter Prüfungen. Richte Build- und Testbefehle an den Repository-Skripten aus; prüfe zentrale Abläufe nach Möglichkeit in unterstützten Browsern und Viewports.
+Nutze bei UI-Änderungen `$frontend-design-accessibility` für eine gezielte Qualitätsprüfung und `$app-verify-ui` zur Auswahl und Dokumentation relevanter Prüfungen. Richte Build- und Testbefehle an den Repository-Skripten aus; prüfe zentrale Abläufe nach Möglichkeit in unterstützten Browsern und Viewports.

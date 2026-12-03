@@ -1,5 +1,5 @@
 ---
-name: idea-refine
+name: project-idea-refine
 description: Schärft rohe Ideen durch strukturiertes divergentes und konvergentes Denken zu konkreten, umsetzbaren Konzepten. Nutzen, wenn eine Idee vage ist, Annahmen vor einem Plan geprüft oder Alternativen vor einer Entscheidung erweitert werden sollen. Auslöser sind unter anderem "ideate", "refine this idea" und "stress-test my plan".
 ---
 
@@ -11,13 +11,13 @@ Schärft rohe Ideen durch strukturiertes divergentes und konvergentes Denken zu 
 
 ## Wann der Skill verwendet wird
 
-Bei der Projektinitialisierung ist `$init` der Einstieg und steuert diesen Skill nach einem gegebenenfalls notwendigen `$interview-me`-Interview, sofern die Ideenschärfung noch nicht abgeschlossen ist. Lies die ursprüngliche Idee aus `.codex/IDEA.md`, berücksichtige Angaben aus dem Gespräch und bewahre die Ausgangsdatei unverändert. Schärfe die Idee mit dem Nutzer und erstelle anschließend `.codex/PROJECT.md` als nachvollziehbare Ausarbeitung mit Verweis auf `.codex/IDEA.md`. Lies eine bereits vorhandene `.codex/PROJECT.md` vor einem Schreibzugriff; gleiche sie mit der geschärften Idee ab, kläre wesentliche Widersprüche und überschreibe bestehende Inhalte nicht stillschweigend. Übergib das Ergebnis an `$init`, das bestehende Entscheidungen übernimmt und keine erneute Ideenschärfung durchführt. Stelle eine Frage pro Gesprächsrunde, wiederhole keine beantworteten Fragen und berücksichtige Alternativen entsprechend der noch offenen Unsicherheit.
+Bei der Projektinitialisierung ist `$project-init` der Einstieg und steuert diesen Skill nach einem gegebenenfalls notwendigen `$project-interview`-Interview, sofern die Ideenschärfung noch nicht abgeschlossen ist. Lies die ursprüngliche Idee aus `.codex/IDEA.md`, berücksichtige Angaben aus dem Gespräch und bewahre die Ausgangsdatei unverändert. Schärfe die Idee mit dem Nutzer und erstelle anschließend `.codex/PROJECT.md` als nachvollziehbare Ausarbeitung mit Verweis auf `.codex/IDEA.md`. Lies eine bereits vorhandene `.codex/PROJECT.md` vor einem Schreibzugriff; gleiche sie mit der geschärften Idee ab, kläre wesentliche Widersprüche und überschreibe bestehende Inhalte nicht stillschweigend. Übergib das Ergebnis an `$project-init`, das bestehende Entscheidungen übernimmt und keine erneute Ideenschärfung durchführt. Stelle eine Frage pro Gesprächsrunde, wiederhole keine beantworteten Fragen und berücksichtige Alternativen entsprechend der noch offenen Unsicherheit.
 
 - Wenn eine Idee noch vage ist und vor der Planung konkretisiert werden muss
 - Wenn Annahmen vor einer Richtungsentscheidung kritisch geprüft werden sollen
 - Wenn vor der Auswahl einer Richtung weitere Möglichkeiten betrachtet werden sollen
 - Auslösende Formulierungen: „Hilf mir, diese Idee zu schärfen“, „Entwickle Ideen zu [Konzept]“ oder „Prüfe meinen Plan kritisch“; ebenso die bestehenden englischen Ausdrücke
-- Nicht für Nutzer, deren Absicht grundsätzlich unklar ist (nutze `interview-me`), oder eine bereits gewählte Richtung, für die eine Spec benötigt wird (nutze `spec-driven-development`)
+- Nicht für Nutzer, deren Absicht grundsätzlich unklar ist (nutze `project-interview`), oder eine bereits gewählte Richtung, für die eine Spec benötigt wird (nutze `spec-driven-development`)
 
 ## Arbeitsweise
 
@@ -32,13 +32,13 @@ Dieser Skill wird hauptsächlich im Dialog verwendet. Rufe ihn mit einer Idee au
 ```bash
 # Optional. Run from the project root so this creates ./docs/ideas.
 # <skill-dir> is the directory that contains this SKILL.md
-# (for example .agents/skills/idea-refine or .cursor/skills/idea-refine).
-bash <skill-dir>/scripts/idea-refine.sh
+# (for example .agents/skills/project-idea-refine or .cursor/skills/project-idea-refine).
+bash <skill-dir>/scripts/project-idea-refine.sh
 ```
 
 ## Ergebnis
 
-Bei `$init` wird das konkretisierte Ergebnis in `.codex/PROJECT.md` gespeichert und an `$init` übergeben. Bei eigenständiger Nutzung kann auf Wunsch ein separates Dokument entstehen. Das Ergebnis enthält:
+Bei `$project-init` wird das konkretisierte Ergebnis in `.codex/PROJECT.md` gespeichert und an `$project-init` übergeben. Bei eigenständiger Nutzung kann auf Wunsch ein separates Dokument entstehen. Das Ergebnis enthält:
 - Problembeschreibung
 - Empfohlene Richtung
 - Wesentliche Annahmen
@@ -88,7 +88,7 @@ Wenn der Nutzer diesen Skill mit einer Idee (`$ARGUMENTS`) aufruft, führe durch
 
    Denke über den ursprünglichen Wunsch hinaus und prüfe mögliche neue Produktansätze.
 
-**In einer bestehenden Codebasis:** Untersuche vorhandene Architektur, Muster und Vorgaben, soweit für die Idee angemessen. Prüfe eine vorhandene `.codex/PROJECT.md` vor Änderungen und kläre wesentliche Widersprüche, ohne bestehende Inhalte stillschweigend zu überschreiben. Während einer Projektinitialisierung übergib die abgestimmte Ausarbeitung an `$init`. Wird eine Feature-Idee in einem bestehenden Projekt durch `$spec-driven-development` koordiniert, übergib das Ergebnis zur Spec dorthin; initialisiere das Projekt nicht erneut. Bei eigenständiger Nutzung richte die Übergabe nach dem Auftrag.
+**In einer bestehenden Codebasis:** Untersuche vorhandene Architektur, Muster und Vorgaben, soweit für die Idee angemessen. Prüfe eine vorhandene `.codex/PROJECT.md` vor Änderungen und kläre wesentliche Widersprüche, ohne bestehende Inhalte stillschweigend zu überschreiben. Während einer Projektinitialisierung übergib die abgestimmte Ausarbeitung an `$project-init`. Wird eine Feature-Idee in einem bestehenden Projekt durch `$spec-driven-development` koordiniert, übergib das Ergebnis zur Spec dorthin; initialisiere das Projekt nicht erneut. Bei eigenständiger Nutzung richte die Übergabe nach dem Auftrag.
 
 Lies `frameworks.md` in diesem Skill-Verzeichnis für zusätzliche Methoden zur Ideenentwicklung. Wende sie gezielt an: Wähle eine zur Idee passende Perspektive und arbeite nicht alle Methoden mechanisch ab.
 
@@ -146,7 +146,7 @@ Erstelle ein konkretes Artefakt: eine Markdown-Kurzbeschreibung, die die Arbeit 
 
 **Die Liste ausgeschlossener Punkte ist besonders wertvoll.** Fokus bedeutet, auch gute Ideen zurückzustellen. Mache die Abwägungen ausdrücklich sichtbar.
 
-Erstelle während `$init` nach der abgestimmten Ideenschärfung `.codex/PROJECT.md` und verweise darin auf `.codex/IDEA.md`. Bei einer bereits existierenden Projektdatei beachte die Abgleich- und Schutzregel oben. Ein zusätzlicher One-Pager unter `docs/ideas/[idea-name].md` ist nur bei entsprechendem Nutzerwunsch nötig; bestehende Dateien bleiben erhalten. Bei eigenständiger Nutzung kläre den Speicherort, wenn ein dauerhaftes Artefakt benötigt wird und der Ort unklar ist.
+Erstelle während `$project-init` nach der abgestimmten Ideenschärfung `.codex/PROJECT.md` und verweise darin auf `.codex/IDEA.md`. Bei einer bereits existierenden Projektdatei beachte die Abgleich- und Schutzregel oben. Ein zusätzlicher One-Pager unter `docs/ideas/[idea-name].md` ist nur bei entsprechendem Nutzerwunsch nötig; bestehende Dateien bleiben erhalten. Bei eigenständiger Nutzung kläre den Speicherort, wenn ein dauerhaftes Artefakt benötigt wird und der Ort unklar ist.
 
 ### Zu vermeidende Vorgehensweisen
 

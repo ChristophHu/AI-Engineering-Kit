@@ -151,7 +151,7 @@ Härtung fragt, ob Angreifer Daten lesen können. Datenschutz fragt zusätzlich,
 - **Unterstütze die geltenden Betroffenenrechte** (GDPR, CCPA und vergleichbare): Export, Berichtigung und Löschung. Gestalte das Schema so, dass Nutzerdaten auffindbar und löschbar bleiben.
 - **Einwilligungen steuern Erhebung und Weitergabe und sind überprüfbar.** Die Übermittlung von PII an Analyse-, Werbe- oder LLM-Anbieter ist eine Weitergabe; der Anbieter benötigt eine Vereinbarung zur Datenverarbeitung. Gestalte regionale Regeln konfigurierbar.
 
-Klassifizierungstabelle: [Datenklassifizierung](references/hardening-patterns.md#data-classification). Ein Datenschutzvorfall kann Meldefristen auslösen; führe die Nachbereitung mit `debugging-and-error-recovery` durch.
+Klassifizierungstabelle: [Datenklassifizierung](references/hardening-patterns.md#data-classification). Ein Datenschutzvorfall kann Meldefristen auslösen; führe die Nachbereitung mit `code-debugging-and-error-recovery` durch.
 
 ### KI- / LLM-Funktionen
 

@@ -1,5 +1,5 @@
 ---
-name: browser-testing-with-devtools
+name: test-browser-with-devtools
 description: Prüft Webanwendungen in echten Browsern über Chrome DevTools MCP, etwa DOM, Konsole, Netzwerk und Darstellung. Nicht für native Apple-Oberflächen; setzt einen verfügbaren und konfigurierten chrome-devtools MCP-Server voraus.
 ---
 
@@ -19,7 +19,7 @@ Nutze Chrome DevTools MCP, um die laufende Anwendung im Browser zu untersuchen. 
 - Überprüfen, ob eine Korrektur im Browser funktioniert
 - Automatisierte UI-Tests durch den Agenten ausführen
 
-**Nicht verwenden:** Bei reinen Backend-Änderungen, CLI-Werkzeugen oder nativen Oberflächen für iOS, iPadOS und macOS. Nutze für native Apple-Oberflächen `$verify-ui` mit der Xcode-Testumgebung des Projekts, einem iOS-/iPadOS-Simulator oder Gerät beziehungsweise der nativen macOS-Testumgebung. Eingebettete Webinhalte können bei Bedarf gesondert mit Browserwerkzeugen geprüft werden.
+**Nicht verwenden:** Bei reinen Backend-Änderungen, CLI-Werkzeugen oder nativen Oberflächen für iOS, iPadOS und macOS. Nutze für native Apple-Oberflächen `$app-verify-ui` mit der Xcode-Testumgebung des Projekts, einem iOS-/iPadOS-Simulator oder Gerät beziehungsweise der nativen macOS-Testumgebung. Eingebettete Webinhalte können bei Bedarf gesondert mit Browserwerkzeugen geprüft werden.
 
 ## Chrome DevTools MCP einrichten
 

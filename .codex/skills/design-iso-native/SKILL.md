@@ -1,5 +1,5 @@
 ---
-name: native-ios-design
+name: design-iso-native
 description: Gestaltet und erstellt native iOS- und iPadOS-Apps mit SwiftUI unter Beachtung der Human Interface Guidelines, Liquid Glass, Leistung und Dynamic Type. Nutze den Skill für SwiftUI-Oberflächen, Typografie, Farben, gemeinsame Komponenten, Liquid Glass, adaptive Layouts und HIG-Prüfungen.
 ---
 

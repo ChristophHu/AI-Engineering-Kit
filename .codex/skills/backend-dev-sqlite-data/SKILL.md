@@ -9,7 +9,7 @@ Kläre Speicherort sowie ein etwaiges Backend und Hosting gemäß `.codex/rules/
 
 Nutze diesen Skill, wenn ein Projekt Daten in SQLite auf iOS, iPadOS, macOS, einem Server oder im Browser speichert. Ermittle zuerst, welche Laufzeit für welche Datenbank zuständig ist und ob diese führender Datenbestand, Cache, lokale Arbeitskopie oder Serverdatenbank ist. SQLite in einer Laufzeit wird nicht automatisch mit SQLite in einer anderen Laufzeit geteilt oder synchronisiert.
 
-Folge bei größeren Änderungen der abgestimmten Spec und dem Plan. Nutze `$spec-driven-development` und `$feature-planning`, wenn Verhalten oder Architektur unklar sind. Bewahre das gewählte Backend: Lokales SQLite kann Supabase, NestJS/PostgreSQL oder C#/SQL Server als Offline-Speicher oder Cache ergänzen; ersetze das Server-Backend des Projekts nicht stillschweigend durch SQLite.
+Folge bei größeren Änderungen der abgestimmten Spec und dem Plan. Nutze `$spec-driven-development` und `$project-feature-planning`, wenn Verhalten oder Architektur unklar sind. Bewahre das gewählte Backend: Lokales SQLite kann Supabase, NestJS/PostgreSQL oder C#/SQL Server als Offline-Speicher oder Cache ergänzen; ersetze das Server-Backend des Projekts nicht stillschweigend durch SQLite.
 
 ## Wann verwenden
 
@@ -98,7 +98,7 @@ Wähle Prüfungen passend zur Plattform und zum abgestimmten Plan. Relevante Pr�
 - Dauerhaftigkeit auf dem Server, Sicherungs- und Wiederherstellungsverfahren sowie Migrationen anhand einer lokalen oder Testkopie prüfen; richte Setup-Prüfungen nicht auf Produktion.
 - Bestätigen, dass Sicherungen und Exporte konsistent sind und keine unbeabsichtigten Geheimnisse enthalten.
 
-Führe destruktive Resets, Produktionsmigrationen oder Änderungen gehosteter Daten nicht ohne ausdrückliche Autorisierung für Umgebung und Aktion aus. Nutze `$verify-setup` für die Einsatzbereitschaft von Laufzeit und Umgebung, `$app-dev-swiftui`, `$app-dev-nextjs` oder `$app-dev-angular` für Plattformkonventionen und den gewählten Backend-Skill für entfernte Integration. Berichte ausgeführte und nicht ausgeführte Prüfungen, offene Entscheidungen und bekannte Speichergrenzen.
+Führe destruktive Resets, Produktionsmigrationen oder Änderungen gehosteter Daten nicht ohne ausdrückliche Autorisierung für Umgebung und Aktion aus. Nutze `$project-verify-setup` für die Einsatzbereitschaft von Laufzeit und Umgebung, `$app-dev-swiftu`, `$app-dev-nextjs` oder `$app-dev-angular` für Plattformkonventionen und den gewählten Backend-Skill für entfernte Integration. Berichte ausgeführte und nicht ausgeführte Prüfungen, offene Entscheidungen und bekannte Speichergrenzen.
 
 ## Offizielle Dokumentation
 

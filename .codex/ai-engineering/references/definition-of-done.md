@@ -1,6 +1,6 @@
 # Definition of Done
 
-Die Definition of Done ergänzt die aufgabenspezifischen Abnahmekriterien um einen wiederverwendbaren Qualitätsmaßstab. Sie gilt für Aufgaben, Features und Releases; die jeweils anwendbaren Prüfungen richten sich nach Änderung, Projekt, Risiko und vorhandener Umgebung. `$planning-and-task-breakdown`, `$incremental-implementation` und `$shipping-and-launch` berücksichtigen diese Referenz.
+Die Definition of Done ergänzt die aufgabenspezifischen Abnahmekriterien um einen wiederverwendbaren Qualitätsmaßstab. Sie gilt für Aufgaben, Features und Releases; die jeweils anwendbaren Prüfungen richten sich nach Änderung, Projekt, Risiko und vorhandener Umgebung. `$project-plan-and-tasks`, `$implementation-incremental` und `$shipping-and-launch` berücksichtigen diese Referenz.
 
 ## Für jede Aufgabe
 

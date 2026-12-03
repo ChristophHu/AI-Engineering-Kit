@@ -1,5 +1,5 @@
 ---
-name: verify-ui
+name: app-verify-ui
 description: Wählt UI- und Funktionsprüfungen für native Apple-, Next.js- und Angular-Projekte aus, führt sie durch und berichtet Nachweise sowie nicht ausgeführte Prüfungen.
 ---
 
@@ -34,7 +34,7 @@ Wähle Prüfungen anhand von Framework-Version, Router, Laufzeit, Browserunterst
 
 - Führe den konfigurierten Produktions-Build und relevante vorhandene Tests aus.
 - Prüfe zentrale Nutzerabläufe, sofern verfügbar, in unterstützten Browsern und repräsentativen Ansichtsgrößen.
-- Nutze `$browser-testing-with-devtools`, wenn Chrome DevTools MCP konfiguriert und verfügbar ist. Verwende andernfalls ein anderes verfügbares und autorisiertes Browser-Testwerkzeug oder berichte Browserprüfungen als nicht ausgeführt.
+- Nutze `$test-browser-with-devtools`, wenn Chrome DevTools MCP konfiguriert und verfügbar ist. Verwende andernfalls ein anderes verfügbares und autorisiertes Browser-Testwerkzeug oder berichte Browserprüfungen als nicht ausgeführt.
 - Berücksichtige von der Änderung betroffene Lade-, Leer-, Validierungs-, Fehler- und Wiederherstellungszustände.
 - Prüfe bei Bedarf Tastaturinteraktion, Fokus, semantische Struktur, Screenreader-Namen, Kontrast sowie Zoom und Umbruch.
 - Prüfe bei betroffenen Änderungen Authentifizierung, Autorisierung, API-Grenzen und den Umgang mit nicht vertrauenswürdigen Eingaben.

@@ -176,7 +176,7 @@ Reichen drei Zyklen wegen der Größe des Artefakts nicht aus, kehre zu Schritt 
 - **`code-review-and-quality`**: Ergänzendes Abschlussreview; Doubt-Driven Development prüft Entscheidungen während der Arbeit. Nutze den passenden Ablauf, ohne einen Slash-Befehl vorauszusetzen.
 - **`source-driven-development`**: SDD prüft *Fakten zu Frameworks* anhand offizieller Dokumentation. Doubt-Driven Development prüft die *Schlussfolgerungen zum Artefakt*: SDD prüft etwa die Existenz einer API, Doubt-Driven Development ihre korrekte Verwendung gemäß Vertrag.
 - **`test-driven-development`**: Der RED-Schritt von TDD macht Zweifel konkret; ein fehlschlagender Test versucht eine Aussage zu widerlegen. Wo TDD gilt, bildet dieser Test den Zweifelsschritt für Verhaltensbehauptungen.
-- **`debugging-and-error-recovery`**: Wenn die Prüfung einen tatsächlichen Fehlerfall aufdeckt, nutze den Debugging-Skill für Lokalisierung und Korrektur.
+- **`code-debugging-and-error-recovery`**: Wenn die Prüfung einen tatsächlichen Fehlerfall aufdeckt, nutze den Debugging-Skill für Lokalisierung und Korrektur.
 - **Orchestrierungsregeln** (`.codex/rules/DELEGATION.md`, vom Projektstamm aus): Die Hauptinstanz koordiniert zulässige Prüfaufträge und beurteilt die Ergebnisse; vermeide unnötige Agentenebenen und unkontrollierte Verschachtelung.
 
 ## Überprüfung

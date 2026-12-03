@@ -1,6 +1,6 @@
 ---
 name: frontend-ui-engineering
-description: Erstellt oder überarbeitet barrierefreie, responsive Web-Oberflächen und Web-Komponenten. Für native Apple-Oberflächen nutze app-dev-swiftui und die passenden Apple-Design- und Prüfabschnitte.
+description: Erstellt oder überarbeitet barrierefreie, responsive Web-Oberflächen und Web-Komponenten. Für native Apple-Oberflächen nutze app-dev-swiftu und die passenden Apple-Design- und Prüfabschnitte.
 ---
 
 # Entwicklung von Web-Oberflächen
@@ -9,7 +9,7 @@ description: Erstellt oder überarbeitet barrierefreie, responsive Web-Oberfläc
 
 Erstelle produktionsreife Oberflächen, die barrierefrei, performant und visuell ausgearbeitet sind. Beachte das Designsystem des Projekts, gestalte Interaktionen bewusst und vermeide austauschbare Gestaltungsmuster.
 
-Dieser Skill gilt für Web-Oberflächen; HTML-, ARIA-, Browser- und Breakpoint-Vorgaben gelten nicht für native Apple-UIs. Für SwiftUI nutze `$app-dev-swiftui`, `$frontend-design-accessibility`, `$native-ios-design` passend zur Plattform und `$verify-ui`. React/TSX-Beispiele sind Beispiele und ersetzen keine Angular- oder Projektkonventionen.
+Dieser Skill gilt für Web-Oberflächen; HTML-, ARIA-, Browser- und Breakpoint-Vorgaben gelten nicht für native Apple-UIs. Für SwiftUI nutze `$app-dev-swiftu`, `$frontend-design-accessibility`, `$design-iso-native` passend zur Plattform und `$app-verify-ui`. React/TSX-Beispiele sind Beispiele und ersetzen keine Angular- oder Projektkonventionen.
 
 ## Wann verwenden
 

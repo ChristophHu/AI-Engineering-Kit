@@ -14,14 +14,14 @@ Nutze diesen Skill, wenn ein Spec-Driven-Plan umgesetzt oder eine Umsetzung anha
 5. Prüfe neben den Spec-Kriterien die passenden Plattformchecks aus `.codex/rules/ARCHITECTURE.md`. Weise nicht ausgeführte Checks und bekannte Einschränkungen ausdrücklich aus.
 6. Berichte Abweichungen, Risiken und nicht erfüllte Kriterien. Nutze `.codex/rules/templates/VERIFICATION.md`, wenn ein dauerhafter Nachweis sinnvoll ist.
    Verknüpfe bei vorhandenen Kennungen die Kriterien und relevanten Aufgaben mit tatsächlich ausgeführten Prüfungen und deren Ergebnissen. Eine geplante Prüfung oder Fertigmeldung allein ist kein bestandener Nachweis. Prüfe bei Abweichungen auch Konsistenz und offene Entscheidungen in Spec und Plan; pflege keinen doppelten Aufgabenstatus.
-7. Bei UI-Änderungen nutze `$frontend-design-accessibility` für die Qualitätsprüfung und `$verify-ui` für die plattformgerechte Auswahl und Dokumentation von Checks. Ziehe bei SwiftUI auf iOS und iPadOS zusätzlich `$native-ios-design` heran; wende bei macOS nur dessen plattformübergreifend geeignete Hinweise entsprechend den Projektkonventionen und unterstützten Betriebssystemversionen an.
+7. Bei UI-Änderungen nutze `$frontend-design-accessibility` für die Qualitätsprüfung und `$app-verify-ui` für die plattformgerechte Auswahl und Dokumentation von Checks. Ziehe bei SwiftUI auf iOS und iPadOS zusätzlich `$design-iso-native` heran; wende bei macOS nur dessen plattformübergreifend geeignete Hinweise entsprechend den Projektkonventionen und unterstützten Betriebssystemversionen an.
 8. Bei Änderungen an personenbezogener Datenverarbeitung nutze `$dsgvo`, um Datenschutzkriterien, Datenzugriffe, Löschung und ausgewiesene offene Entscheidungen zu prüfen.
-9. Bei Release- oder Deployment-Arbeiten nutze `$deploy` für Preflight, autorisierte Veröffentlichung und Nachkontrolle.
+9. Bei Release- oder Deployment-Arbeiten nutze `$project-deploy` für Preflight, autorisierte Veröffentlichung und Nachkontrolle.
 10. Bei Supabase-Änderungen nutze `$backend-dev-supabase`, um Migrationen, Grants/RLS, Auth, Storage oder Edge Functions entsprechend dem betroffenen Umfang zu prüfen.
 11. Bei NestJS-/PostgreSQL-Änderungen nutze `$backend-dev-nestjs-postgres`, um API-Sicherheit, Schema/Migrationen, Authentifizierung/Autorisierung und die Umsetzung der Swagger-Entscheidung zu prüfen; prüfe bereitgestellte UI und Dokument auf Schutz.
 12. Bei C#-/ASP.NET-Core- und SQL-Server-Änderungen nutze `$backend-dev-csharp-sqlserver`, um API-Sicherheit, Migrationen, SQL-Zugriff, die Swagger-Entscheidung und das gewählte Hosting zu prüfen; prüfe bereitgestellte UI und Dokument auf Schutz.
 13. Bei SQLite-Änderungen nutze `$backend-dev-sqlite-data`, um Migrationen, lokale/serverseitige/browserbasierte Speicherung, Persistenz und gegebenenfalls Offline-Synchronisierung und Konflikte zu prüfen.
-14. Wenn die Umsetzung von lokaler Laufzeit, CLI, Konfiguration oder Umgebungsvariablen abhängt, nutze `$verify-setup` für die Readiness-Prüfung, ohne geheime Werte offenzulegen.
+14. Wenn die Umsetzung von lokaler Laufzeit, CLI, Konfiguration oder Umgebungsvariablen abhängt, nutze `$project-verify-setup` für die Readiness-Prüfung, ohne geheime Werte offenzulegen.
 15. Wenn die Aufgabe einen Commit umfasst oder ein abgeschlossener, geprüfter Arbeitsschritt committet werden soll, nutze `$git-workflow-and-versioning` für Staging, Diff-Prüfung und Commit.
 
 Ergebnis: Implementierung beziehungsweise Review mit nachvollziehbarem Status pro Abnahmekriterium.
