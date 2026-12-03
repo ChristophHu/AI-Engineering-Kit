@@ -65,7 +65,7 @@ Nach deiner Bestätigung übergibt der Skill automatisch an `$spec-driven-develo
 
 ### Dateiname und Status
 
-Ein Dateiname wie `features/TERM_01_termine-exportieren.md` enthält ein Bereichskürzel, eine mindestens zweistellige Nummer und ein erkennbares Ziel. Der Skill verwendet ein passendes vorhandenes Kürzel oder bestimmt ein neues und wählt eine freie Nummer. Eine bereits vorhandene Datei für dasselbe Feature wird geprüft und gezielt fortgeschrieben.
+Ein Dateiname wie `features/TERM_01_termine-exportieren.md` enthält ein Bereichskürzel, eine mindestens zweistellige Nummer und ein erkennbares Ziel. Der Skill verwendet ein passendes vorhandenes Kürzel oder bestimmt ein neues und wählt eine freie Nummer. Jede neue Feature-Idee erhält eine eigene Datei, auch wenn sie ein bestehendes Feature erweitert.
 
 Jede neue Feature-Datei erhält YAML-Frontmatter, zum Beispiel:
 
@@ -83,11 +83,11 @@ implemented_at: null
 
 ### Bestehendes Feature ändern
 
-Nenne bei einem Update die bestehende Feature-Datei und beschreibe, was sich ändern soll. Beispielsweise:
+Beschreibe eine neue Erweiterung mit `$project-add-feature` und nenne die zugehörige bestehende Feature-Datei. Beispielsweise:
 
-> Nutze `$spec-driven-development`, um `features/TERM_01_termine-exportieren.md` zu prüfen und um den Export als CSV zu ergänzen.
+> Nutze `$project-add-feature`: Erweitere `features/TERM_01_termine-exportieren.md` um den Export als CSV.
 
-Der Agent liest die vorhandene Spec und den relevanten Code, klärt wesentliche offene Fragen und aktualisiert die Anforderungen passend zum Auftrag. Bereits vorhandene Inhalte und Entscheidungen werden berücksichtigt; `create_at` bleibt erhalten. Bei einer eigenständigen neuen Funktion kannst du stattdessen `$project-add-feature` verwenden. Kleine, eindeutige Änderungen können auch knapp behandelt werden.
+Der Agent liest die vorhandene Spec und den relevanten Code, klärt wesentliche offene Fragen und erstellt eine neue Spec mit eigener ID und einem Verweis auf das ursprüngliche Feature. Der Status `implemented` und der Abschlusszeitpunkt der ursprünglichen Spec bleiben unverändert. Die neue Spec beginnt mit `status: planned` und `implemented_at: null`. Korrekturen oder Präzisierungen einer bereits erfassten Idee können weiterhin in deren bestehender Spec erfolgen; dafür kann `$spec-driven-development` direkt genutzt werden.
 
 
 ## Ablauf

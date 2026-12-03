@@ -22,7 +22,7 @@ Trenne belegte Fakten von Annahmen. Kläre nur Fragen, deren Antwort die Lösung
 
 Nutze die EPIC-Dimensionen passend zu Umfang und Risiko: Anforderungen eindeutig und einzeln formulieren, beobachtbare Prüfkriterien, Abhängigkeiten, Ausnahmen und offene Entscheidungen festhalten. Bei mehrteiligen Vorhaben verwende stabile Anforderungskennungen nach Projektkonvention, um Spec, Plan und Prüfungen zu verbinden. Für vertiefte Erstellung oder Prüfung siehe `.codex/skills/spec-driven-development/references/epic.md`; die 40 Praktiken sind keine starre Pflichtliste für jede Änderung.
 
-**Ausgabe:** Für ein neues Feature eine eigene Spec unter `features/` nach den Datei- und Frontmatter-Vorgaben von `$project-add-feature`; Feature-Beschreibung und Spec stehen in derselben Datei. Für andere Aufgaben `SPEC.md` oder eine kompakte Spec im Aufgaben-/Planungsartefakt. Eine Spec beschreibt das Was und Warum, nicht vorschnell eine konkrete Implementierung.
+**Ausgabe:** Für jede neue Feature-Idee, auch die Erweiterung eines bestehenden Features, eine eigene Spec unter `features/` nach den Datei- und Frontmatter-Vorgaben von `$project-add-feature`; Feature-Beschreibung und Spec stehen in derselben Datei. Verweise bei Erweiterungen auf die bestehende Spec und bewahre deren Umsetzungsstatus und Abschlusszeitpunkt. Für andere Aufgaben `SPEC.md` oder eine kompakte Spec im Aufgaben-/Planungsartefakt. Eine Spec beschreibt das Was und Warum, nicht vorschnell eine konkrete Implementierung.
 
 ### 2. Plan
 
@@ -42,7 +42,7 @@ Prüfe jedes Abnahmekriterium anhand des Ergebnisses. Führe passende Tests, Bui
 
 Ordne tatsächliche Nachweise bei vorhandenen Kennungen den Kriterien und bei Bedarf Aufgaben zu. Eine geplante Prüfung oder Fertigmeldung gilt nicht als bestandener Nachweis. Markiere nicht anwendbare EPIC-Praktiken getrennt von fehlenden Informationen.
 
-**Ausgabe:** `VERIFICATION.md` oder eine knappe Prüfübersicht mit Kriterium, Nachweis und Status. Setze bei Feature-Specs mit entsprechendem Frontmatter nach vollständiger Umsetzung und erfolgreicher Prüfung aller anwendbaren Kriterien `status: implemented` und `implemented_at` auf den tatsächlichen Abschlusszeitpunkt mit Zeitzone. Bewahre `create_at`; bei offenen oder ungeprüften Kriterien bleibt der bisherige geplante Status bestehen.
+**Ausgabe:** `VERIFICATION.md` oder eine knappe Prüfübersicht mit Kriterium, Nachweis und Status. Setze beim erstmaligen Abschluss geplanter Feature-Specs mit entsprechendem Frontmatter nach vollständiger Umsetzung und erfolgreicher Prüfung aller anwendbaren Kriterien `status: implemented` und `implemented_at` auf den tatsächlichen Abschlusszeitpunkt mit Zeitzone. Bewahre `create_at`; bei offenen oder ungeprüften Kriterien bleibt der bisherige geplante Status bestehen. Setze bereits umgesetzte Specs wegen einer Erweiterung niemals auf `planned` zurück und bewahre ihren Abschlusszeitpunkt.
 
 ## Übergabekriterien
 
