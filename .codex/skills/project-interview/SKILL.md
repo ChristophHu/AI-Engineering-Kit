@@ -15,7 +15,7 @@ Dieser Skill klärt die Lücke frühzeitig. Andere Skills der Definitionsphase s
 
 ## Wann verwenden
 
-Bei der Projektinitialisierung ist `$project-init` der Einstiegspunkt und koordiniert dieses Interview nur, wenn Absicht oder wesentliche Anforderungen noch unklar sind. Berücksichtige die ursprüngliche `.codex/IDEA.md`, eine vorhandene `.codex/PROJECT.md` und bereits im Gespräch genannte Informationen. Stelle jeweils eine Frage und wiederhole keine geklärten Entscheidungen. Gib die geklärte Absicht an `$project-init` zurück; dieser koordiniert `$project-idea-refine`, sofern die Schärfung noch nicht abgeschlossen ist.
+Bei der Projektinitialisierung ist `$project-init` der Einstiegspunkt und koordiniert dieses Interview nur, wenn Absicht oder wesentliche Anforderungen noch unklar sind. Berücksichtige die ursprüngliche `.codex/idea/idea.md`, eine vorhandene `.codex/PROJECT.md` und bereits im Gespräch genannte Informationen. Stelle jeweils eine Frage und wiederhole keine geklärten Entscheidungen. Gib die geklärte Absicht an `$project-init` zurück; dieser koordiniert `$project-idea-refine`, sofern die Schärfung noch nicht abgeschlossen ist.
 
 Nutze diesen Skill, wenn:
 
@@ -182,7 +182,7 @@ Nach zwei Fragen zeigt sich, dass eigentlich eine Liste benötigt wird. Ein Dash
 
 ## Zusammenspiel mit anderen Skills
 
-- **`project-init` / `project-idea-refine`**: Bei der Initialisierung koordiniert `$project-init` ein optionales Interview und nur bei noch ausstehender Schärfung `$project-idea-refine`, das `.codex/IDEA.md` zu `.codex/PROJECT.md` ausarbeitet.
+- **`project-init` / `project-idea-refine`**: Bei der Initialisierung koordiniert `$project-init` ein optionales Interview und nur bei noch ausstehender Schärfung `$project-idea-refine`, das `.codex/idea/idea.md` zu `.codex/PROJECT.md` ausarbeitet.
 - **`spec-driven-development`**: Übergib eine konkrete, bestätigte Absicht zur Dokumentation an `spec-driven-development`.
 - **`project-feature-planning` / `project-plan-and-tasks`**: Nach der Spec führt `$project-feature-planning` die Planung; nutze `$project-plan-and-tasks`, wenn eine detaillierte Zerlegung im selben maßgeblichen Plan hilfreich ist.
 - **`doubt-driven-development`**: Interview-me klärt die Absicht vor Entscheidungen; doubt-driven prüft Ergebnisse nach Entscheidungen kritisch.

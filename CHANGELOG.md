@@ -2,6 +2,16 @@
 
 Wichtige Änderungen am AI Engineering Kit werden hier dokumentiert.
 
+## 2.0.0
+
+### Hinzugefügt
+
+- Referenzbilder können im Ideenordner abgelegt und in der Projektbeschreibung verlinkt werden. `$project-init` berücksichtigt sie bei der Produkterkundung.
+
+### Geändert
+
+- Die Projektidee liegt unter `.codex/idea/idea.md`. Bei Updates wird die bisherige `.codex/IDEA.md` kopiert und erhalten; bei unabhängigen alten und neuen Dateien wird ein Konflikt gemeldet. Vorhandene Verweise auf den alten Pfad müssen angepasst werden.
+
 ## Noch nicht veröffentlicht
 
 ### Hinzugefügt

@@ -12,7 +12,7 @@ import sys
 import tempfile
 
 # Bei jeder veröffentlichten Änderung am installierten Kit erhöhen (MAJOR.MINOR.PATCH).
-KIT_VERSION = '1.0.3'
+KIT_VERSION = '2.0.0'
 START = '<!-- AI-ENGINEERING-KIT:START -->'
 END = '<!-- AI-ENGINEERING-KIT:END -->'
 MANIFEST = '.codex/ai-engineering/install-manifest.json'
@@ -23,7 +23,7 @@ Für Entwicklungsaufgaben beachte `.codex/rules/RULES.md` und den passenden Abla
 
 Beim ersten Arbeitsauftrag nach dieser Installation prüfe zuerst den Repository-Status und folge `.codex/skills/git-workflow-and-versioning/SKILL.md`: Nutze ein vorhandenes Repository ohne verschachteltes `.git`; initialisiere mit `git init` nur dann am Projektstamm, wenn noch kein Repository zuständig ist. Erstelle bei einem frischen Repository nach Prüfung der Dateien direkt den ersten Commit.
 
-Beginne die Arbeit an einer neuen oder noch unklaren Projektidee mit `$project-init` und lies dazu `.codex/IDEA.md` sowie `.codex/skills/project-init/SKILL.md`. Berücksichtige vorhandene Projektunterlagen und bereits bestätigte Entscheidungen. Starte keine erneute Projektinitialisierung für eine konkrete neue Funktion in einem etablierten Projekt; nutze dafür `$project-add-feature`.
+Beginne die Arbeit an einer neuen oder noch unklaren Projektidee mit `$project-init` und lies dazu `.codex/idea/idea.md` sowie `.codex/skills/project-init/SKILL.md`. Berücksichtige vorhandene Projektunterlagen und bereits bestätigte Entscheidungen. Starte keine erneute Projektinitialisierung für eine konkrete neue Funktion in einem etablierten Projekt; nutze dafür `$project-add-feature`.
 <!-- AI-ENGINEERING-KIT:END -->'''
 IDEA = '''# Projektbeschreibung
 
@@ -112,7 +112,7 @@ def main():
 
     manifest_path = target / MANIFEST
     # Metadata and its parents must not redirect writes outside the project.
-    for part in (target / '.codex', target / '.codex/ai-engineering', manifest_path, target / 'AGENTS.md', target / '.codex/IDEA.md'):
+    for part in (target / '.codex', target / '.codex/ai-engineering', manifest_path, target / 'AGENTS.md', target / '.codex/IDEA.md', target / '.codex/idea', target / '.codex/idea/idea.md'):
         if part.is_symlink():
             fail(f'Symbolischer Link im Zielpfad: {part}')
     old = None
@@ -155,9 +155,18 @@ def main():
     if conflicts:
         fail('Konflikte in Kit-Dateien; keine Änderungen vorgenommen:\n' + '\n'.join(conflicts))
 
-    idea_path = target / '.codex/IDEA.md'
+    idea_path = target / '.codex/idea/idea.md'
+    legacy_idea_path = target / '.codex/IDEA.md'
     idea_data = None
-    if not idea_path.exists():
+    legacy_hash = None
+    if legacy_idea_path.exists():
+        legacy_data = legacy_idea_path.read_bytes()
+        legacy_hash = digest(legacy_data)
+        if idea_path.exists() and (not old or old.get('legacy_idea_sha256') != legacy_hash):
+            fail('Konflikt: Alte und neue Projektidee sind vorhanden. Bitte gleiche .codex/IDEA.md und .codex/idea/idea.md ab.')
+        if not idea_path.exists():
+            idea_data = legacy_data
+    if not idea_path.exists() and idea_data is None:
         if sys.stdin.isatty():
             print('Beschreibe das Projekt. Beende die Eingabe mit einer leeren Zeile:')
             lines = []
@@ -172,10 +181,12 @@ def main():
     new_manifest = {'format': 1, 'version': kit_version,
                     'agents_block_sha256': digest(BLOCK.encode()),
                     'files': {name: digest(data) for name, (data, _) in sorted(files.items())}}
+    if legacy_hash is not None:
+        new_manifest['legacy_idea_sha256'] = legacy_hash
     writes = {target / name: value for name, value in files.items()}
     writes[agents_path] = (agents_text.encode(), 0o644)
     if idea_data is not None:
-        writes[idea_path] = (idea_data.encode(), 0o644)
+        writes[idea_path] = (idea_data if isinstance(idea_data, bytes) else idea_data.encode(), 0o644)
     writes[manifest_path] = ((json.dumps(new_manifest, indent=2, ensure_ascii=False) + '\n').encode(), 0o644)
     deletes = [safe_path(target, name) for name in (old['files'] if old else {}) if name not in files]
 
@@ -220,6 +231,7 @@ def main():
     print(f'AI Engineering Kit {kit_version} in {target} installiert bzw. aktualisiert.')
     if idea_data == IDEA:
         print(f'Ergänze die Projektbeschreibung in {idea_path}.')
+    print('Vor $project-init kannst du .codex/idea/idea.md bearbeiten und Bilder in .codex/idea/ ablegen und darin verlinken.')
     if old is None and existing_block is not None:
         print('Bisherige Installation ohne Versionsdatei übernommen; bestehende Kit-Dateien wurden überschrieben.')
 

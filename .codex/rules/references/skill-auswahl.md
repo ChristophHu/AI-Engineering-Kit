@@ -4,7 +4,7 @@ Wähle Skills anhand von Auftrag, Projektzustand und Plattform. Lies die jeweili
 
 ## Einstieg
 
-- **Neues Projekt oder noch unklare Produktidee:** `$project-init` koordiniert den Einstieg. Es nutzt `$project-interview` und `$project-idea-refine` nur bei Bedarf, erhält `.codex/IDEA.md` und übernimmt bereits abgeschlossene Ideenschärfung ohne Wiederholung.
+- **Neues Projekt oder noch unklare Produktidee:** `$project-init` koordiniert den Einstieg. Es nutzt `$project-interview` und `$project-idea-refine` nur bei Bedarf, erhält `.codex/idea/idea.md` und übernimmt bereits abgeschlossene Ideenschärfung ohne Wiederholung.
 - **Bestehendes Projekt mit neuer Feature-Idee oder Funktion:** Nutze `$project-add-feature` für Klärung, Abgleich und automatische Übergabe an `$spec-driven-development`. Die Spec liegt unter `features/`; der Ablauf endet dort. Planung und Umsetzung folgen bei gesondertem Auftrag. Eine erneute Projektinitialisierung ist nicht erforderlich. Für bestehende Specs, konkrete Änderungen und Reviews kann `$spec-driven-development` direkt genutzt werden.
 - **Fehler, Review oder andere konkrete Aufgabe:** Wähle den passenden Skill direkt, beispielsweise `$code-debugging-and-error-recovery` oder `$code-review-and-quality`.
 

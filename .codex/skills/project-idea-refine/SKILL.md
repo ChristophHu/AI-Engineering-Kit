@@ -11,7 +11,7 @@ Schärft rohe Ideen durch strukturiertes divergentes und konvergentes Denken zu 
 
 ## Wann der Skill verwendet wird
 
-Bei der Projektinitialisierung ist `$project-init` der Einstieg und steuert diesen Skill nach einem gegebenenfalls notwendigen `$project-interview`-Interview, sofern die Ideenschärfung noch nicht abgeschlossen ist. Lies die ursprüngliche Idee aus `.codex/IDEA.md`, berücksichtige Angaben aus dem Gespräch und bewahre die Ausgangsdatei unverändert. Schärfe die Idee mit dem Nutzer und erstelle anschließend `.codex/PROJECT.md` als nachvollziehbare Ausarbeitung mit Verweis auf `.codex/IDEA.md`. Lies eine bereits vorhandene `.codex/PROJECT.md` vor einem Schreibzugriff; gleiche sie mit der geschärften Idee ab, kläre wesentliche Widersprüche und überschreibe bestehende Inhalte nicht stillschweigend. Übergib das Ergebnis an `$project-init`, das bestehende Entscheidungen übernimmt und keine erneute Ideenschärfung durchführt. Stelle eine Frage pro Gesprächsrunde, wiederhole keine beantworteten Fragen und berücksichtige Alternativen entsprechend der noch offenen Unsicherheit.
+Bei der Projektinitialisierung ist `$project-init` der Einstieg und steuert diesen Skill nach einem gegebenenfalls notwendigen `$project-interview`-Interview, sofern die Ideenschärfung noch nicht abgeschlossen ist. Lies die ursprüngliche Idee aus `.codex/idea/idea.md`, berücksichtige Angaben aus dem Gespräch und bewahre die Ausgangsdatei unverändert. Schärfe die Idee mit dem Nutzer und erstelle anschließend `.codex/PROJECT.md` als nachvollziehbare Ausarbeitung mit Verweis auf `.codex/idea/idea.md`. Lies eine bereits vorhandene `.codex/PROJECT.md` vor einem Schreibzugriff; gleiche sie mit der geschärften Idee ab, kläre wesentliche Widersprüche und überschreibe bestehende Inhalte nicht stillschweigend. Übergib das Ergebnis an `$project-init`, das bestehende Entscheidungen übernimmt und keine erneute Ideenschärfung durchführt. Stelle eine Frage pro Gesprächsrunde, wiederhole keine beantworteten Fragen und berücksichtige Alternativen entsprechend der noch offenen Unsicherheit.
 
 - Wenn eine Idee noch vage ist und vor der Planung konkretisiert werden muss
 - Wenn Annahmen vor einer Richtungsentscheidung kritisch geprüft werden sollen
@@ -146,7 +146,7 @@ Erstelle ein konkretes Artefakt: eine Markdown-Kurzbeschreibung, die die Arbeit 
 
 **Die Liste ausgeschlossener Punkte ist besonders wertvoll.** Fokus bedeutet, auch gute Ideen zurückzustellen. Mache die Abwägungen ausdrücklich sichtbar.
 
-Erstelle während `$project-init` nach der abgestimmten Ideenschärfung `.codex/PROJECT.md` und verweise darin auf `.codex/IDEA.md`. Bei einer bereits existierenden Projektdatei beachte die Abgleich- und Schutzregel oben. Ein zusätzlicher One-Pager unter `docs/ideas/[idea-name].md` ist nur bei entsprechendem Nutzerwunsch nötig; bestehende Dateien bleiben erhalten. Bei eigenständiger Nutzung kläre den Speicherort, wenn ein dauerhaftes Artefakt benötigt wird und der Ort unklar ist.
+Erstelle während `$project-init` nach der abgestimmten Ideenschärfung `.codex/PROJECT.md` und verweise darin auf `.codex/idea/idea.md`. Bei einer bereits existierenden Projektdatei beachte die Abgleich- und Schutzregel oben. Ein zusätzlicher One-Pager unter `docs/ideas/[idea-name].md` ist nur bei entsprechendem Nutzerwunsch nötig; bestehende Dateien bleiben erhalten. Bei eigenständiger Nutzung kläre den Speicherort, wenn ein dauerhaftes Artefakt benötigt wird und der Ort unklar ist.
 
 ### Zu vermeidende Vorgehensweisen
 
@@ -193,5 +193,5 @@ Nach Abschluss der Ideenentwicklung:
 - [ ] Relevante Alternativen wurden, wo hilfreich, betrachtet, ohne geklärte Entscheidungen erneut zu öffnen
 - [ ] Verborgene Annahmen und Strategien zu ihrer Überprüfung sind ausdrücklich aufgeführt
 - [ ] Eine Liste ausgeschlossener Punkte macht Abwägungen sichtbar
-- [ ] Bei Initialisierung liegt die abgestimmte Ausarbeitung in `.codex/PROJECT.md` mit Bezug auf die erhaltene `.codex/IDEA.md` vor; andernfalls erfolgt die Übergabe am vereinbarten Ort
+- [ ] Bei Initialisierung liegt die abgestimmte Ausarbeitung in `.codex/PROJECT.md` mit Bezug auf die erhaltene `.codex/idea/idea.md` vor; andernfalls erfolgt die Übergabe am vereinbarten Ort
 - [ ] Der Nutzer hat die endgültige Richtung vor Beginn der Implementierung bestätigt
