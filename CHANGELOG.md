@@ -2,7 +2,7 @@
 
 Wichtige Änderungen am AI Engineering Kit werden hier dokumentiert.
 
-## 2.0.0
+## 1.0.4
 
 ### Hinzugefügt
 

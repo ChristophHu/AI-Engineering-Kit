@@ -30,7 +30,7 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual(result.returncode == 0, ok, result.stderr)
         return result
 
-    def bump(self, value='2.0.1'):
+    def bump(self, value='1.0.5'):
         script = self.kit / 'install.py'
         script.write_text(re.sub(r"KIT_VERSION = '[^']+'", f"KIT_VERSION = '{value}'", script.read_text()))
 
@@ -39,23 +39,23 @@ class InstallerTests(unittest.TestCase):
         (self.target / 'AGENTS.md').write_text('Eigene Regeln\n')
         self.run_install()
         manifest = self.target / '.codex/ai-engineering/install-manifest.json'
-        self.assertEqual(json.loads(manifest.read_text())['version'], '2.0.0')
+        self.assertEqual(json.loads(manifest.read_text())['version'], '1.0.4')
         idea = self.target / '.codex/idea/idea.md'
         idea.write_text('Meine Idee')
         (self.target / '.codex/skills/eigener').mkdir()
         (self.target / '.codex/skills/eigener/SKILL.md').write_text('eigen')
         (self.kit / '.codex/rules/r').write_text('aktualisiert')
         (self.kit / '.codex/skills/demo/SKILL.md').unlink()
-        self.bump('2.10.0')
+        self.bump('1.10.0')
         self.run_install()
         self.assertEqual((self.target / '.codex/rules/r').read_text(), 'aktualisiert')
         self.assertFalse((self.target / '.agents/skills/demo/SKILL.md').exists())
         self.assertEqual(idea.read_text(), 'Meine Idee')
         self.assertTrue((self.target / '.codex/skills/eigener/SKILL.md').exists())
         self.assertTrue((self.target / 'AGENTS.md').read_text().startswith('Eigene Regeln\n'))
-        self.assertEqual(json.loads(manifest.read_text())['version'], '2.10.0')
+        self.assertEqual(json.loads(manifest.read_text())['version'], '1.10.0')
         script = self.kit / 'install.py'
-        script.write_text(script.read_text().replace('2.10.0', '2.9.0'))
+        script.write_text(script.read_text().replace('1.10.0', '1.9.0'))
         self.run_install(ok=False)
 
     def test_same_version_and_modified_file_block_update(self):
@@ -67,7 +67,7 @@ class InstallerTests(unittest.TestCase):
         result = self.run_install(ok=False)
         self.assertIn('.codex/rules/r', result.stderr)
         self.assertEqual(local.read_text(), 'lokal geändert')
-        self.assertEqual(json.loads((self.target / '.codex/ai-engineering/install-manifest.json').read_text())['version'], '2.0.0')
+        self.assertEqual(json.loads((self.target / '.codex/ai-engineering/install-manifest.json').read_text())['version'], '1.0.4')
 
     def test_legacy_overwrite_and_agents_preservation(self):
         path = self.target / '.codex/rules/r'
@@ -133,7 +133,7 @@ class InstallerTests(unittest.TestCase):
         self.run_install()
         self.assertEqual(new.read_text(), 'Ergänzte Idee')
         self.assertEqual(image.read_bytes(), b'bild')
-        self.bump('2.0.2')
+        self.bump('1.0.6')
         legacy.write_text('Alte Idee verändert')
         self.run_install(ok=False)
         self.assertEqual(new.read_text(), 'Ergänzte Idee')
@@ -162,11 +162,11 @@ class InstallerTests(unittest.TestCase):
         legacy = self.target / '.codex/IDEA.md'
         new.rename(legacy)
         legacy.write_text('Idee aus Version 1')
-        self.bump('2.0.0')
+        self.bump('1.0.4')
         self.run_install()
         self.assertEqual(new.read_text(), 'Idee aus Version 1')
         self.assertEqual(legacy.read_text(), 'Idee aus Version 1')
-        self.assertEqual(json.loads((self.target / '.codex/ai-engineering/install-manifest.json').read_text())['version'], '2.0.0')
+        self.assertEqual(json.loads((self.target / '.codex/ai-engineering/install-manifest.json').read_text())['version'], '1.0.4')
 
 
 if __name__ == '__main__':
