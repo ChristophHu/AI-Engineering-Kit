@@ -12,7 +12,7 @@ import sys
 import tempfile
 
 # Bei jeder veröffentlichten Änderung am installierten Kit erhöhen (MAJOR.MINOR.PATCH).
-KIT_VERSION = '1.0.4'
+KIT_VERSION = '1.0.5'
 START = '<!-- AI-ENGINEERING-KIT:START -->'
 END = '<!-- AI-ENGINEERING-KIT:END -->'
 MANIFEST = '.codex/ai-engineering/install-manifest.json'
@@ -29,6 +29,7 @@ IDEA = '''# Projektbeschreibung
 
 Beschreibe die für dieses Projekt relevanten Punkte, zum Beispiel:
 
+- Projekt- oder App-Name
 - Ziel des Projekts
 - Plattform (native Apple-App, Web-App oder beides)
 - Frontend-Technologie (z. B. Next.js oder Angular)
@@ -168,6 +169,8 @@ def main():
             idea_data = legacy_data
     if not idea_path.exists() and idea_data is None:
         if sys.stdin.isatty():
+            print('Wie lautet der Projektname oder Name der zukünftigen Anwendung? (optional)')
+            project_name = sys.stdin.readline().strip()
             print('Beschreibe das Projekt. Beende die Eingabe mit einer leeren Zeile:')
             lines = []
             for line in sys.stdin:
@@ -175,6 +178,8 @@ def main():
                     break
                 lines.append(line.rstrip('\n'))
             idea_data = ('# Projektbeschreibung\n\n' + '\n'.join(lines) + '\n') if lines else IDEA
+            if project_name:
+                idea_data = f'# Projektname\n\n{project_name}\n\n' + idea_data
         else:
             idea_data = IDEA
 
@@ -231,7 +236,7 @@ def main():
     print(f'AI Engineering Kit {kit_version} in {target} installiert bzw. aktualisiert.')
     if idea_data == IDEA:
         print(f'Ergänze die Projektbeschreibung in {idea_path}.')
-    print('Vor $project-init kannst du .codex/idea/idea.md bearbeiten und Bilder in .codex/idea/ ablegen und darin verlinken.')
+    print('Vor $project-init kannst du .codex/idea/idea.md bearbeiten und Bilder in .codex/idea/ ablegen; Verlinkungen sind optional.')
     if old is None and existing_block is not None:
         print('Bisherige Installation ohne Versionsdatei übernommen; bestehende Kit-Dateien wurden überschrieben.')
 

@@ -30,7 +30,7 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual(result.returncode == 0, ok, result.stderr)
         return result
 
-    def bump(self, value='1.0.5'):
+    def bump(self, value='1.0.6'):
         script = self.kit / 'install.py'
         script.write_text(re.sub(r"KIT_VERSION = '[^']+'", f"KIT_VERSION = '{value}'", script.read_text()))
 
@@ -39,7 +39,7 @@ class InstallerTests(unittest.TestCase):
         (self.target / 'AGENTS.md').write_text('Eigene Regeln\n')
         self.run_install()
         manifest = self.target / '.codex/ai-engineering/install-manifest.json'
-        self.assertEqual(json.loads(manifest.read_text())['version'], '1.0.4')
+        self.assertEqual(json.loads(manifest.read_text())['version'], '1.0.5')
         idea = self.target / '.codex/idea/idea.md'
         idea.write_text('Meine Idee')
         (self.target / '.codex/skills/eigener').mkdir()
@@ -67,7 +67,7 @@ class InstallerTests(unittest.TestCase):
         result = self.run_install(ok=False)
         self.assertIn('.codex/rules/r', result.stderr)
         self.assertEqual(local.read_text(), 'lokal geändert')
-        self.assertEqual(json.loads((self.target / '.codex/ai-engineering/install-manifest.json').read_text())['version'], '1.0.4')
+        self.assertEqual(json.loads((self.target / '.codex/ai-engineering/install-manifest.json').read_text())['version'], '1.0.5')
 
     def test_legacy_overwrite_and_agents_preservation(self):
         path = self.target / '.codex/rules/r'
@@ -114,9 +114,30 @@ class InstallerTests(unittest.TestCase):
     def test_interactive_description_can_reference_future_image(self):
         code = 'import sys, runpy; sys.stdin.isatty = lambda: True; sys.argv = sys.argv[1:]; runpy.run_path(sys.argv[0], run_name="__main__")'
         result = subprocess.run(['python3', '-c', code, str(self.kit / 'install.py'), str(self.target)],
-                                input='Wie auf ![Skizze](skizze.png)\n\n', text=True, capture_output=True)
+                                input='Meine App\nWie auf ![Skizze](skizze.png)\n\n', text=True, capture_output=True)
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn('![Skizze](skizze.png)', (self.target / '.codex/idea/idea.md').read_text())
+        idea = (self.target / '.codex/idea/idea.md').read_text()
+        self.assertIn('Meine App', idea)
+        self.assertIn('![Skizze](skizze.png)', idea)
+        self.assertLess(result.stdout.index('Projektname'), result.stdout.index('Beschreibe das Projekt'))
+
+    def test_interactive_empty_name_preserves_description(self):
+        code = 'import sys, runpy; sys.stdin.isatty = lambda: True; sys.argv = sys.argv[1:]; runpy.run_path(sys.argv[0], run_name="__main__")'
+        result = subprocess.run(['python3', '-c', code, str(self.kit / 'install.py'), str(self.target)],
+                                input='\nMeine Beschreibung\n\n', text=True, capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn('Meine Beschreibung', (self.target / '.codex/idea/idea.md').read_text())
+
+    def test_interactive_existing_idea_is_not_prompted_or_changed(self):
+        idea = self.target / '.codex/idea/idea.md'
+        idea.parent.mkdir(parents=True)
+        idea.write_text('Bestehende Idee')
+        code = 'import sys, runpy; sys.stdin.isatty = lambda: True; sys.argv = sys.argv[1:]; runpy.run_path(sys.argv[0], run_name="__main__")'
+        result = subprocess.run(['python3', '-c', code, str(self.kit / 'install.py'), str(self.target)],
+                                input='', text=True, capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(idea.read_text(), 'Bestehende Idee')
+        self.assertNotIn('Wie lautet der Projektname', result.stdout)
 
     def test_legacy_idea_is_copied_without_removing_original(self):
         legacy = self.target / '.codex/IDEA.md'

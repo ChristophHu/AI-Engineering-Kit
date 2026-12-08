@@ -2,6 +2,13 @@
 
 Wichtige Änderungen am AI Engineering Kit werden hier dokumentiert.
 
+## 1.0.5
+
+### Geändert
+
+- Bei einer neuen interaktiven Installation wird der Projekt- oder App-Name vor der Beschreibung abgefragt.
+- `$project-init` berücksichtigt alle Bilder im Ideenordner einschließlich Unterordnern, auch ohne Verweis in der Projektidee.
+
 ## 1.0.4
 
 ### Hinzugefügt
